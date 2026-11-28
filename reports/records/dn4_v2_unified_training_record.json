@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "experiment": "cub_dn4_unified_training_v2",
+  "config_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\configs\\dn4_unified_training_v2.json",
+  "config_sha256": "4bbb9cd7f9b0da3a238070b630524ee211e77dfcdf343ff8be84d6f2a26cacda",
+  "code_fingerprint_sha256": "b6bf3be18b502e27cd9a8e9d7c4b1528f8bd90e35d9ad8b74b72e3d4be5ff048",
+  "split_sha256": {
+    "train": "8ae8741fb9bc7930e2642ed2e33674f79d19b9e89428f7be7bfc07840ce71f5b",
+    "val": "8f5b47df130fbec258dd39ed2452d29029768289b8b2b7ad910df6ac0a8e8e00"
+  },
+  "trainable_parameters": 262144,
+  "trainable_scope": "adapter",
+  "training_budget_per_run": "4 epochs x 30 episodes = 120 episodes",
+  "checkpoint_verifications": [
+    {
+      "shot": 1,
+      "model_id": "M3c_fusion_support_norm_gate",
+      "seed": 42,
+      "cached_val_acc": 0.8000000000000002,
+      "full_image_val_acc": 0.8000000000000002,
+      "abs_diff": 0.0
+    },
+    {
+      "shot": 5,
+      "model_id": "M3c_fusion_support_norm_gate",
+      "seed": 42,
+      "cached_val_acc": 0.9066666666666666,
+      "full_image_val_acc": 0.9066666666666666,
+      "abs_diff": 0.0
+    }
+  ],
+  "elapsed_seconds": 264.76,
+  "outputs": {
+    "episode_metrics": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_unified_v2\\unified_training_episode_metrics.csv",
+    "seed_summary": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_unified_v2\\unified_training_seed_summary.csv",
+    "overall_summary": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_unified_v2\\unified_training_overall_summary.csv",
+    "figure": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_unified_v2\\figures\\fig5_unified_training_and_confirmation.png"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "initialization": "imagenet",
+  "seed": 43,
+  "best_epoch": 17,
+  "best_validation_accuracy": 0.8764,
+  "total_training_seconds": 2177.8015572999993,
+  "best_checkpoint": "outputs/stage07_ablation/backbone/runs/supervised_imagenet_seed43/checkpoints/best.pth",
+  "best_checkpoint_sha256": "5ce29b58df5ddf6e91582baa8c577aa477f2c493b2660ac69a68224b4cd70f64",
+  "backbone_export": "outputs/stage07_ablation/backbone/runs/supervised_imagenet_seed43/checkpoints/backbone_best.pth",
+  "backbone_export_sha256": "03919f879815d0ec36d50cbfc1928dbc97441016e913adf1406b4cadc7d44e49"
+}

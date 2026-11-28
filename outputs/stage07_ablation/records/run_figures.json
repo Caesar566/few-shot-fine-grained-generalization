@@ -1,0 +1,17 @@
+{
+  "stage": "stage07_ablation",
+  "group_executed": "figures",
+  "device": "cpu",
+  "gpu_name": null,
+  "environment_cache_redirects": {
+    "TMP": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\.tmp",
+    "TEMP": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\.tmp",
+    "TMPDIR": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\.tmp",
+    "TORCH_HOME": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\cache\\torch",
+    "HF_HOME": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\cache\\hf",
+    "PIP_CACHE_DIR": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\cache\\pip",
+    "UV_CACHE_DIR": "D:\\YMU\\class\\project\\.uv_cache",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+  },
+  "elapsed_seconds": 8.22135949999938
+}

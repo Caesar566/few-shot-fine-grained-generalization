@@ -56,14 +56,16 @@ def main(argv=None):
     k_shot = training["k_shot"] if args.k_shot is None else args.k_shot
     n_query = training["n_query"] if args.n_query is None else args.n_query
     episodes = training["eval_episodes"] if args.episodes is None else args.episodes
-    seed = args.seed if args.seed is not None else training["seed"] + 20_000
+    default_seed_offset = 10_000 if args.dataset == "cub" and args.split == "val" else 20_000
+    seed = args.seed if args.seed is not None else training["seed"] + default_seed_offset
     if min(n_way, k_shot, n_query, episodes) < 1:
         parser.error("way/shot/query 和 episode 数必须为正整数")
     transform = get_cub_transforms(training["image_size"], False)
     if args.dataset == "cub":
         data_root = args.data_root or PROJECT_ROOT / "data/raw/CUB_200_2011"
-        for split in ("train", "val", "test"):
-            if sha256_file(args.splits_dir / f"{split}_images.txt") != training["split_hashes"][split]:
+        required_splits = ("train", "val") if args.split == "val" else ("train", "val", "test")
+        for split in required_splits:
+            if split not in training["split_hashes"] or sha256_file(args.splits_dir / f"{split}_images.txt") != training["split_hashes"][split]:
                 parser.error(f"CUB {split} 清单与训练检查点不一致")
         manifest = args.splits_dir / f"{args.split}_images.txt"
         dataset = CUBFewShotDataset(data_root, manifest, transform)
@@ -93,13 +95,15 @@ def main(argv=None):
             "source_dataset": "cub", "target_dataset": args.dataset,
             "split": args.split,
             "target_manifest_hash": manifest_hash,
-            "episode_plan_hash": plan_hash(plan), "test_episode_seed": seed,
+            "episode_plan_hash": plan_hash(plan),
+            ("validation_episode_seed" if args.dataset == "cub" and args.split == "val" else "test_episode_seed"): seed,
             "n_way": n_way, "k_shot": k_shot, "n_query": n_query,
             "episodes": episodes, "image_size": training["image_size"],
             "preprocessing": "imagenet-resize-center-v1",
         },
         metric_key: metrics, "checkpoint": str(args.checkpoint.resolve()),
-        "checkpoint_sha256": checkpoint_hash, "test_plan": str(plan_file),
+        "checkpoint_sha256": checkpoint_hash,
+        ("validation_plan" if args.dataset == "cub" and args.split == "val" else "test_plan"): str(plan_file),
         "device": str(device), "torch_version": str(torch.__version__),
     }
     suffix = f"{args.dataset}_{args.split}_{n_way}way_{k_shot}shot_{n_query}query_{episodes}ep_seed{seed}_{manifest_hash[:12]}"

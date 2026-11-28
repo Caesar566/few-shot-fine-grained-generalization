@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "initialization": "random",
+  "seed": 44,
+  "best_epoch": 49,
+  "best_validation_accuracy": 0.6264,
+  "total_training_seconds": 2109.1526287999986,
+  "best_checkpoint": "outputs/stage07_ablation/backbone/runs/supervised_random_seed44/checkpoints/best.pth",
+  "best_checkpoint_sha256": "975fd43726ead56f82171153b476ccb4b2d241db19aa3681efb44e4b6586a740",
+  "backbone_export": "outputs/stage07_ablation/backbone/runs/supervised_random_seed44/checkpoints/backbone_best.pth",
+  "backbone_export_sha256": "202266d109378ce2be09b9ce189da002fbf87d36cff3b2da3cf4117a82cc1d4b"
+}

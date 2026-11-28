@@ -1,0 +1,365 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="580" viewBox="0 0 1180 580" font-family="Arial, Helvetica, sans-serif">
+<rect width="1180" height="580" fill="#ffffff"/>
+<text x="590.0" y="31.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Species-Level Confusion Matrix (NABirds) vs Episode-Slot Diagnostic Matrix</text>
+<text x="590.0" y="52.2" font-size="12" fill="#64748b" text-anchor="middle">Reconstructed via true species mapping (never conflating local slots 0..4 with fixed species)</text>
+<text x="411.0" y="86.5" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">(a) Top-14 Most Confused NABirds Species Sub-Matrix (Counts)</text>
+<text x="209.0" y="127.2" font-size="9" fill="#0f172a" text-anchor="end">Cinnamon Teal</text>
+<text x="229.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S1</text>
+<text x="30.0" y="127.2" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S1:</text>
+<rect x="215.0" y="110.0" width="28.0" height="28.0" fill="#89b3da" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="229.0" y="126.8" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">42</text>
+<rect x="243.0" y="110.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="271.0" y="110.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="299.0" y="110.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="327.0" y="110.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="355.0" y="110.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="383.0" y="110.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="411.0" y="110.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="439.0" y="110.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="467.0" y="110.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="495.0" y="110.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="523.0" y="110.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="551.0" y="110.0" width="28.0" height="28.0" fill="#ffbeba" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="565.0" y="126.8" font-size="8" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="579.0" y="110.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="209.0" y="155.2" font-size="9" fill="#0f172a" text-anchor="end">Bushtit</text>
+<text x="257.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S2</text>
+<text x="30.0" y="155.2" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S2:</text>
+<rect x="215.0" y="138.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="243.0" y="138.0" width="28.0" height="28.0" fill="#80add7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="257.0" y="154.8" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">49</text>
+<rect x="271.0" y="138.0" width="28.0" height="28.0" fill="#ffdddb" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="285.0" y="154.8" font-size="8" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="299.0" y="138.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="327.0" y="138.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="355.0" y="138.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="383.0" y="138.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="411.0" y="138.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="439.0" y="138.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="467.0" y="138.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="495.0" y="138.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="523.0" y="138.0" width="28.0" height="28.0" fill="#ffdddb" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="537.0" y="154.8" font-size="8" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="551.0" y="138.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="579.0" y="138.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="209.0" y="183.2" font-size="9" fill="#0f172a" text-anchor="end">Rufous-crowned Sparrow</text>
+<text x="285.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S3</text>
+<text x="30.0" y="183.2" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S3:</text>
+<rect x="215.0" y="166.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="243.0" y="166.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="271.0" y="166.0" width="28.0" height="28.0" fill="#5e95c9" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="285.0" y="182.8" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">74</text>
+<rect x="299.0" y="166.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="327.0" y="166.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="355.0" y="166.0" width="28.0" height="28.0" fill="#ffbeba" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="369.0" y="182.8" font-size="8" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="383.0" y="166.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="411.0" y="166.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="439.0" y="166.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="467.0" y="166.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="495.0" y="166.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="523.0" y="166.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="551.0" y="166.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="579.0" y="166.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="209.0" y="211.2" font-size="9" fill="#0f172a" text-anchor="end">Blue Grosbeak</text>
+<text x="313.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S4</text>
+<text x="30.0" y="211.2" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S4:</text>
+<rect x="215.0" y="194.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="243.0" y="194.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="271.0" y="194.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="299.0" y="194.0" width="28.0" height="28.0" fill="#92b9de" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="313.0" y="210.8" font-size="8" fill="#0f172a" text-anchor="middle" font-weight="bold">33</text>
+<rect x="327.0" y="194.0" width="28.0" height="28.0" fill="#ffdddb" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="341.0" y="210.8" font-size="8" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="355.0" y="194.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="383.0" y="194.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="411.0" y="194.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="439.0" y="194.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="467.0" y="194.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="495.0" y="194.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="523.0" y="194.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="551.0" y="194.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="579.0" y="194.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="209.0" y="239.2" font-size="9" fill="#0f172a" text-anchor="end">Red Crossbill</text>
+<text x="341.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S5</text>
+<text x="30.0" y="239.2" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S5:</text>
+<rect x="215.0" y="222.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="243.0" y="222.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="271.0" y="222.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="299.0" y="222.0" width="28.0" height="28.0" fill="#ff8078" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="313.0" y="238.8" font-size="8" fill="#0f172a" text-anchor="middle" font-weight="bold">4</text>
+<rect x="327.0" y="222.0" width="28.0" height="28.0" fill="#92b9de" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="341.0" y="238.8" font-size="8" fill="#0f172a" text-anchor="middle" font-weight="bold">33</text>
+<rect x="355.0" y="222.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="383.0" y="222.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="411.0" y="222.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="439.0" y="222.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="467.0" y="222.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="495.0" y="222.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="523.0" y="222.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="551.0" y="222.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="579.0" y="222.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="209.0" y="267.1" font-size="9" fill="#0f172a" text-anchor="end">White-crowned Sparrow</text>
+<text x="369.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S6</text>
+<text x="30.0" y="267.1" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S6:</text>
+<rect x="215.0" y="250.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="243.0" y="250.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="271.0" y="250.0" width="28.0" height="28.0" fill="#ffdddb" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="285.0" y="266.8" font-size="8" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="299.0" y="250.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="327.0" y="250.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="355.0" y="250.0" width="28.0" height="28.0" fill="#6d9fcf" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="369.0" y="266.8" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">55</text>
+<rect x="383.0" y="250.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="411.0" y="250.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="439.0" y="250.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="467.0" y="250.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="495.0" y="250.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="523.0" y="250.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="551.0" y="250.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="579.0" y="250.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="209.0" y="295.1" font-size="9" fill="#0f172a" text-anchor="end">Northern Pintail</text>
+<text x="397.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S7</text>
+<text x="30.0" y="295.1" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S7:</text>
+<rect x="215.0" y="278.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="243.0" y="278.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="271.0" y="278.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="299.0" y="278.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="327.0" y="278.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="355.0" y="278.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="383.0" y="278.0" width="28.0" height="28.0" fill="#7aa8d4" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="397.0" y="294.8" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">36</text>
+<rect x="411.0" y="278.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="439.0" y="278.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="467.0" y="278.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="495.0" y="278.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="523.0" y="278.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="551.0" y="278.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="579.0" y="278.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="209.0" y="323.1" font-size="9" fill="#0f172a" text-anchor="end">Rose-breasted Grosbeak</text>
+<text x="425.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S8</text>
+<text x="30.0" y="323.1" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S8:</text>
+<rect x="215.0" y="306.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="243.0" y="306.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="271.0" y="306.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="299.0" y="306.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="327.0" y="306.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="355.0" y="306.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="383.0" y="306.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="411.0" y="306.0" width="28.0" height="28.0" fill="#83afd8" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="425.0" y="322.8" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">39</text>
+<rect x="439.0" y="306.0" width="28.0" height="28.0" fill="#ffdddb" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="453.0" y="322.8" font-size="8" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="467.0" y="306.0" width="28.0" height="28.0" fill="#ffbeba" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="481.0" y="322.8" font-size="8" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="495.0" y="306.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="523.0" y="306.0" width="28.0" height="28.0" fill="#ffdddb" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="537.0" y="322.8" font-size="8" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="551.0" y="306.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="579.0" y="306.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="209.0" y="351.1" font-size="9" fill="#0f172a" text-anchor="end">Ovenbird</text>
+<text x="453.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S9</text>
+<text x="30.0" y="351.1" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S9:</text>
+<rect x="215.0" y="334.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="243.0" y="334.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="271.0" y="334.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="299.0" y="334.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="327.0" y="334.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="355.0" y="334.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="383.0" y="334.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="411.0" y="334.0" width="28.0" height="28.0" fill="#ff9f99" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="425.0" y="350.8" font-size="8" fill="#0f172a" text-anchor="middle" font-weight="bold">3</text>
+<rect x="439.0" y="334.0" width="28.0" height="28.0" fill="#679bcd" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="453.0" y="350.8" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">73</text>
+<rect x="467.0" y="334.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="495.0" y="334.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="523.0" y="334.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="551.0" y="334.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="579.0" y="334.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="209.0" y="379.1" font-size="9" fill="#0f172a" text-anchor="end">Brown-headed Nuthatch</text>
+<text x="481.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S10</text>
+<text x="30.0" y="379.1" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S10:</text>
+<rect x="215.0" y="362.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="243.0" y="362.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="271.0" y="362.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="299.0" y="362.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="327.0" y="362.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="355.0" y="362.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="383.0" y="362.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="411.0" y="362.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="439.0" y="362.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="467.0" y="362.0" width="28.0" height="28.0" fill="#6ea0cf" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="481.0" y="378.8" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">40</text>
+<rect x="495.0" y="362.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="523.0" y="362.0" width="28.0" height="28.0" fill="#ff9f99" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="537.0" y="378.8" font-size="8" fill="#0f172a" text-anchor="middle" font-weight="bold">3</text>
+<rect x="551.0" y="362.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="579.0" y="362.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="209.0" y="407.1" font-size="9" fill="#0f172a" text-anchor="end">Peregrine Falcon</text>
+<text x="509.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S11</text>
+<text x="30.0" y="407.1" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S11:</text>
+<rect x="215.0" y="390.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="243.0" y="390.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="271.0" y="390.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="299.0" y="390.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="327.0" y="390.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="355.0" y="390.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="383.0" y="390.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="411.0" y="390.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="439.0" y="390.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="467.0" y="390.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="495.0" y="390.0" width="28.0" height="28.0" fill="#95bbdf" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="509.0" y="406.8" font-size="8" fill="#0f172a" text-anchor="middle" font-weight="bold">27</text>
+<rect x="523.0" y="390.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="551.0" y="390.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="579.0" y="390.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="209.0" y="435.1" font-size="9" fill="#0f172a" text-anchor="end">House Sparrow</text>
+<text x="537.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S12</text>
+<text x="30.0" y="435.1" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S12:</text>
+<rect x="215.0" y="418.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="243.0" y="418.0" width="28.0" height="28.0" fill="#ffbeba" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="257.0" y="434.8" font-size="8" fill="#0f172a" text-anchor="middle">2</text>
+<rect x="271.0" y="418.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="299.0" y="418.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="327.0" y="418.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="355.0" y="418.0" width="28.0" height="28.0" fill="#ff8078" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="369.0" y="434.8" font-size="8" fill="#0f172a" text-anchor="middle" font-weight="bold">4</text>
+<rect x="383.0" y="418.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="411.0" y="418.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="439.0" y="418.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="467.0" y="418.0" width="28.0" height="28.0" fill="#ff6157" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="481.0" y="434.8" font-size="8" fill="#0f172a" text-anchor="middle" font-weight="bold">5</text>
+<rect x="495.0" y="418.0" width="28.0" height="28.0" fill="#ff9f99" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="509.0" y="434.8" font-size="8" fill="#0f172a" text-anchor="middle" font-weight="bold">3</text>
+<rect x="523.0" y="418.0" width="28.0" height="28.0" fill="#90b8dd" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="537.0" y="434.8" font-size="8" fill="#0f172a" text-anchor="middle" font-weight="bold">31</text>
+<rect x="551.0" y="418.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="579.0" y="418.0" width="28.0" height="28.0" fill="#ffdddb" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="593.0" y="434.8" font-size="8" fill="#0f172a" text-anchor="middle">1</text>
+<text x="209.0" y="463.1" font-size="9" fill="#0f172a" text-anchor="end">Northern Shoveler</text>
+<text x="565.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S13</text>
+<text x="30.0" y="463.1" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S13:</text>
+<rect x="215.0" y="446.0" width="28.0" height="28.0" fill="#ffdddb" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="229.0" y="462.8" font-size="8" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="243.0" y="446.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="271.0" y="446.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="299.0" y="446.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="327.0" y="446.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="355.0" y="446.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="383.0" y="446.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="411.0" y="446.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="439.0" y="446.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="467.0" y="446.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="495.0" y="446.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="523.0" y="446.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="551.0" y="446.0" width="28.0" height="28.0" fill="#80add7" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="565.0" y="462.8" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">43</text>
+<rect x="579.0" y="446.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="209.0" y="491.1" font-size="9" fill="#0f172a" text-anchor="end">Red-tailed Hawk</text>
+<text x="593.0" y="519.1" font-size="9" fill="#0f172a" text-anchor="middle" font-weight="bold">S14</text>
+<text x="30.0" y="491.1" font-size="9" fill="#0f172a" text-anchor="start" font-weight="bold">S14:</text>
+<rect x="215.0" y="474.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="243.0" y="474.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="271.0" y="474.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="299.0" y="474.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="327.0" y="474.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="355.0" y="474.0" width="28.0" height="28.0" fill="#ffdddb" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="369.0" y="490.8" font-size="8" fill="#0f172a" text-anchor="middle">1</text>
+<rect x="383.0" y="474.0" width="28.0" height="28.0" fill="#ff9f99" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="397.0" y="490.8" font-size="8" fill="#0f172a" text-anchor="middle" font-weight="bold">3</text>
+<rect x="411.0" y="474.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="439.0" y="474.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="467.0" y="474.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="495.0" y="474.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="523.0" y="474.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="551.0" y="474.0" width="28.0" height="28.0" fill="#fffcfc" stroke="#cbd5e1" stroke-width="0.6"/>
+<rect x="579.0" y="474.0" width="28.0" height="28.0" fill="#6ea0cf" stroke="#cbd5e1" stroke-width="0.6"/>
+<text x="593.0" y="490.8" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">40</text>
+<text x="910.0" y="86.5" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">(b) 5x5 Episode-Local Slot Diagnostic Matrix</text>
+<text x="910.0" y="107.5" font-size="10" fill="#64748b" text-anchor="middle">(Uniform across slots 0..4 confirms zero slot order bias)</text>
+<text x="730.0" y="182.8" font-size="11" fill="#0f172a" text-anchor="end" font-weight="bold">True Slot 0</text>
+<text x="774.0" y="506.9" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="bold">Pred 0</text>
+<rect x="740.0" y="145.0" width="68.0" height="68.0" fill="#1f5aa6" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="774.0" y="175.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">78.6%</text>
+<text x="774.0" y="194.4" font-size="9" fill="#ffffff" text-anchor="middle">(2357)</text>
+<rect x="808.0" y="145.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="842.0" y="175.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">5.5%</text>
+<text x="842.0" y="194.4" font-size="9" fill="#0f172a" text-anchor="middle">(165)</text>
+<rect x="876.0" y="145.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="910.0" y="175.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">5.8%</text>
+<text x="910.0" y="194.4" font-size="9" fill="#0f172a" text-anchor="middle">(175)</text>
+<rect x="944.0" y="145.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="978.0" y="175.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">4.8%</text>
+<text x="978.0" y="194.4" font-size="9" fill="#0f172a" text-anchor="middle">(145)</text>
+<rect x="1012.0" y="145.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="1046.0" y="175.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">5.3%</text>
+<text x="1046.0" y="194.4" font-size="9" fill="#0f172a" text-anchor="middle">(158)</text>
+<text x="730.0" y="250.8" font-size="11" fill="#0f172a" text-anchor="end" font-weight="bold">True Slot 1</text>
+<text x="842.0" y="506.9" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="bold">Pred 1</text>
+<rect x="740.0" y="213.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="774.0" y="243.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">5.5%</text>
+<text x="774.0" y="262.4" font-size="9" fill="#0f172a" text-anchor="middle">(165)</text>
+<rect x="808.0" y="213.0" width="68.0" height="68.0" fill="#1f5aa6" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="842.0" y="243.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">76.8%</text>
+<text x="842.0" y="262.4" font-size="9" fill="#ffffff" text-anchor="middle">(2304)</text>
+<rect x="876.0" y="213.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="910.0" y="243.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">6.5%</text>
+<text x="910.0" y="262.4" font-size="9" fill="#0f172a" text-anchor="middle">(195)</text>
+<rect x="944.0" y="213.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="978.0" y="243.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">5.1%</text>
+<text x="978.0" y="262.4" font-size="9" fill="#0f172a" text-anchor="middle">(152)</text>
+<rect x="1012.0" y="213.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="1046.0" y="243.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">6.1%</text>
+<text x="1046.0" y="262.4" font-size="9" fill="#0f172a" text-anchor="middle">(184)</text>
+<text x="730.0" y="318.9" font-size="11" fill="#0f172a" text-anchor="end" font-weight="bold">True Slot 2</text>
+<text x="910.0" y="506.9" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="bold">Pred 2</text>
+<rect x="740.0" y="281.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="774.0" y="311.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">5.9%</text>
+<text x="774.0" y="330.4" font-size="9" fill="#0f172a" text-anchor="middle">(177)</text>
+<rect x="808.0" y="281.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="842.0" y="311.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">5.3%</text>
+<text x="842.0" y="330.4" font-size="9" fill="#0f172a" text-anchor="middle">(160)</text>
+<rect x="876.0" y="281.0" width="68.0" height="68.0" fill="#1f5aa6" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="910.0" y="311.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">77.3%</text>
+<text x="910.0" y="330.4" font-size="9" fill="#ffffff" text-anchor="middle">(2320)</text>
+<rect x="944.0" y="281.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="978.0" y="311.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">5.7%</text>
+<text x="978.0" y="330.4" font-size="9" fill="#0f172a" text-anchor="middle">(171)</text>
+<rect x="1012.0" y="281.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="1046.0" y="311.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">5.7%</text>
+<text x="1046.0" y="330.4" font-size="9" fill="#0f172a" text-anchor="middle">(172)</text>
+<text x="730.0" y="386.9" font-size="11" fill="#0f172a" text-anchor="end" font-weight="bold">True Slot 3</text>
+<text x="978.0" y="506.9" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="bold">Pred 3</text>
+<rect x="740.0" y="349.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="774.0" y="379.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">5.4%</text>
+<text x="774.0" y="398.4" font-size="9" fill="#0f172a" text-anchor="middle">(161)</text>
+<rect x="808.0" y="349.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="842.0" y="379.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">4.7%</text>
+<text x="842.0" y="398.4" font-size="9" fill="#0f172a" text-anchor="middle">(142)</text>
+<rect x="876.0" y="349.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="910.0" y="379.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">7.2%</text>
+<text x="910.0" y="398.4" font-size="9" fill="#0f172a" text-anchor="middle">(215)</text>
+<rect x="944.0" y="349.0" width="68.0" height="68.0" fill="#1f5aa6" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="978.0" y="379.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">77.7%</text>
+<text x="978.0" y="398.4" font-size="9" fill="#ffffff" text-anchor="middle">(2332)</text>
+<rect x="1012.0" y="349.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="1046.0" y="379.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">5.0%</text>
+<text x="1046.0" y="398.4" font-size="9" fill="#0f172a" text-anchor="middle">(150)</text>
+<text x="730.0" y="454.9" font-size="11" fill="#0f172a" text-anchor="end" font-weight="bold">True Slot 4</text>
+<text x="1046.0" y="506.9" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="bold">Pred 4</text>
+<rect x="740.0" y="417.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="774.0" y="447.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">6.1%</text>
+<text x="774.0" y="466.4" font-size="9" fill="#0f172a" text-anchor="middle">(182)</text>
+<rect x="808.0" y="417.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="842.0" y="447.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">6.2%</text>
+<text x="842.0" y="466.4" font-size="9" fill="#0f172a" text-anchor="middle">(187)</text>
+<rect x="876.0" y="417.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="910.0" y="447.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">5.0%</text>
+<text x="910.0" y="466.4" font-size="9" fill="#0f172a" text-anchor="middle">(151)</text>
+<rect x="944.0" y="417.0" width="68.0" height="68.0" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="978.0" y="447.0" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">5.4%</text>
+<text x="978.0" y="466.4" font-size="9" fill="#0f172a" text-anchor="middle">(163)</text>
+<rect x="1012.0" y="417.0" width="68.0" height="68.0" fill="#1f5aa6" stroke="#94a3b8" stroke-width="1.0"/>
+<text x="1046.0" y="447.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">77.2%</text>
+<text x="1046.0" y="466.4" font-size="9" fill="#ffffff" text-anchor="middle">(2317)</text>
+</svg>

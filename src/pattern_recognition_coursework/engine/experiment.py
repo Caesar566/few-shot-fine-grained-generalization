@@ -18,6 +18,7 @@ from pattern_recognition_coursework.data.cub_dataset import (
 )
 from pattern_recognition_coursework.data.episodes import load_or_create_plan, plan_hash
 from pattern_recognition_coursework.models.few_shot import FewShotModel
+from pattern_recognition_coursework.models.metrics.local import VALID_LOCAL_MODES
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
@@ -175,6 +176,10 @@ def _parser():
     parser.add_argument("--learnable-temperature", action="store_true")
     parser.add_argument("--local-k", type=int, default=3)
     parser.add_argument("--local-weight", type=float, default=0.5)
+    parser.add_argument("--fusion-scale", choices=["raw", "class_zscore"], default="raw",
+                        help="raw preserves existing checkpoints; class_zscore aligns branch scores")
+    parser.add_argument("--local-mode", choices=list(VALID_LOCAL_MODES), default="baseline",
+                        help="Single-factor local descriptor matching mode")
     parser.add_argument("--fce-steps", type=int, default=5)
     parser.add_argument("--adapter", action="store_true", help="Identity-initialized 512-d linear adapter")
     parser.add_argument("--trainable-scope", choices=["full", "layer4", "adapter"], default="full",
@@ -229,19 +234,20 @@ def main(argv=None):
     set_seed(args.seed)
 
     train = CUBFewShotDataset(args.data_root, args.splits_dir / "train_images.txt",
-                               get_cub_transforms(args.image_size, True))
+                              get_cub_transforms(args.image_size, True))
     val = CUBFewShotDataset(args.data_root, args.splits_dir / "val_images.txt",
-                             get_cub_transforms(args.image_size, False))
+                            get_cub_transforms(args.image_size, False))
     if set(train.classes) & set(val.classes):
         raise ValueError("CUB train/val 类别存在交集")
     split_hashes = {split: sha256_file(args.splits_dir / f"{split}_images.txt")
-                    for split in ("train", "val", "test")}
+                    for split in (("train", "val") if args.skip_test else ("train", "val", "test"))}
     val_plan, val_plan_path = create_plan(val, args, "val", args.seed + 10_000)
     model = FewShotModel(
         args.method, args.pretrained, args.metric, args.episode_standardization,
         args.shrinkage, args.temperature, args.learnable_temperature,
         args.backbone_weights, args.backbone_prefix, args.local_k, args.local_weight,
-        args.fce_steps, args.adapter,
+        args.fce_steps, args.adapter, fusion_scale=args.fusion_scale,
+        local_mode=args.local_mode,
     ).to(device)
     trainable_names = configure_trainable_scope(model, args.trainable_scope)
     model_config = dict(model.model_config)
@@ -334,7 +340,7 @@ def main(argv=None):
                           "status": "validation_only"}, ensure_ascii=False))
         return result
     test = CUBFewShotDataset(args.data_root, args.splits_dir / "test_images.txt",
-                              get_cub_transforms(args.image_size, False))
+                             get_cub_transforms(args.image_size, False))
     if set(train.classes) & set(test.classes) or set(val.classes) & set(test.classes):
         raise ValueError("CUB test 类别与 train/val 存在交集")
     test_plan, test_plan_path = create_plan(test, args, "test", args.seed + 20_000)

@@ -1,0 +1,7 @@
+{
+  "unique_images": 14352,
+  "extraction_seconds": 59.59992600000078,
+  "ms_per_image": 4.1527261705686165,
+  "gpu_peak_allocated_mb": 541.68701171875,
+  "gpu_peak_reserved_mb": 2066.0
+}

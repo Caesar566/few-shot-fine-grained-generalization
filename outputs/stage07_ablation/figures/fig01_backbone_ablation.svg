@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="560" viewBox="0 0 1080 560" font-family="Arial, Helvetica, sans-serif">
+<rect width="1080" height="560" fill="#ffffff"/>
+<text x="540.0" y="34.3" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">Ablation A: Backbone Initialization Impact on Source &amp; Cross-Dataset Accuracy</text>
+<text x="540.0" y="56.2" font-size="12" fill="#64748b" text-anchor="middle">ResNet-18 Global Cosine ProtoNet across 3 Independent Training Seeds (42, 43, 44); Bars = Mean ± 1 SD, Dots = Individual Seeds</text>
+<rect x="195.0" y="68.0" width="16.0" height="12.0" fill="#d66b19" />
+<text x="217.0" y="78.2" font-size="12" fill="#0f172a" text-anchor="start" font-weight="bold">A1: Random Init</text>
+<rect x="365.0" y="68.0" width="16.0" height="12.0" fill="#14826d" />
+<text x="387.0" y="78.2" font-size="12" fill="#0f172a" text-anchor="start" font-weight="bold">A3: SimCLR Pretrained</text>
+<rect x="583.0" y="68.0" width="16.0" height="12.0" fill="#1f5aa6" />
+<text x="605.0" y="78.2" font-size="12" fill="#0f172a" text-anchor="start" font-weight="bold">A2: ImageNet Pretrained</text>
+<line x1="100.0" y1="475.0" x2="1040.0" y2="475.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="90.0" y="478.9" font-size="11" fill="#64748b" text-anchor="end">40</text>
+<line x1="100.0" y1="412.8" x2="1040.0" y2="412.8" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="90.0" y="416.7" font-size="11" fill="#64748b" text-anchor="end">50</text>
+<line x1="100.0" y1="350.7" x2="1040.0" y2="350.7" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="90.0" y="354.5" font-size="11" fill="#64748b" text-anchor="end">60</text>
+<line x1="100.0" y1="288.5" x2="1040.0" y2="288.5" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="90.0" y="292.4" font-size="11" fill="#64748b" text-anchor="end">70</text>
+<line x1="100.0" y1="226.3" x2="1040.0" y2="226.3" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="90.0" y="230.2" font-size="11" fill="#64748b" text-anchor="end">80</text>
+<line x1="100.0" y1="164.2" x2="1040.0" y2="164.2" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="90.0" y="168.0" font-size="11" fill="#64748b" text-anchor="end">90</text>
+<line x1="100.0" y1="102.0" x2="1040.0" y2="102.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="90.0" y="105.8" font-size="11" fill="#64748b" text-anchor="end">100</text>
+<line x1="100.0" y1="102.0" x2="100.0" y2="475.0" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="100.0" y1="475.0" x2="1040.0" y2="475.0" stroke="#0f172a" stroke-width="1.5"/>
+<text x="92.0" y="78.2" font-size="12" fill="#0f172a" text-anchor="start" font-weight="bold">Accuracy (%)</text>
+<text x="217.5" y="503.2" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">CUB Val 1-shot</text>
+<rect x="142.5" y="330.2" width="46.0" height="144.8" fill="#d66b19" stroke="#0f172a" stroke-width="0.8"/>
+<line x1="165.5" y1="334.8" x2="165.5" y2="325.6" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="160.5" y1="334.8" x2="170.5" y2="334.8" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="160.5" y1="325.6" x2="170.5" y2="325.6" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="161.0" cy="335.2" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="165.5" cy="329.1" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="170.0" cy="326.2" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<text x="165.5" y="318.1" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">63.3</text>
+<rect x="194.5" y="280.3" width="46.0" height="194.7" fill="#14826d" stroke="#0f172a" stroke-width="0.8"/>
+<line x1="217.5" y1="283.6" x2="217.5" y2="277.1" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="212.5" y1="283.6" x2="222.5" y2="283.6" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="212.5" y1="277.1" x2="222.5" y2="277.1" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="213.0" cy="276.6" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="217.5" cy="282.6" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="222.0" cy="281.7" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<text x="217.5" y="269.6" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">71.3</text>
+<rect x="246.5" y="188.8" width="46.0" height="286.2" fill="#1f5aa6" stroke="#0f172a" stroke-width="0.8"/>
+<line x1="269.5" y1="190.5" x2="269.5" y2="187.1" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="264.5" y1="190.5" x2="274.5" y2="190.5" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="264.5" y1="187.1" x2="274.5" y2="187.1" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="265.0" cy="190.6" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="269.5" cy="187.2" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="274.0" cy="188.6" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<text x="269.5" y="179.6" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">86.0</text>
+<text x="452.5" y="503.2" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">NABirds 1-shot</text>
+<rect x="377.5" y="386.9" width="46.0" height="88.1" fill="#d66b19" stroke="#0f172a" stroke-width="0.8"/>
+<line x1="400.5" y1="389.7" x2="400.5" y2="384.1" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="395.5" y1="389.7" x2="405.5" y2="389.7" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="395.5" y1="384.1" x2="405.5" y2="384.1" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="396.0" cy="390.0" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="400.5" cy="386.2" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="405.0" cy="384.5" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<text x="400.5" y="376.6" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">54.2</text>
+<rect x="429.5" y="342.5" width="46.0" height="132.5" fill="#14826d" stroke="#0f172a" stroke-width="0.8"/>
+<line x1="452.5" y1="344.6" x2="452.5" y2="340.4" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="447.5" y1="344.6" x2="457.5" y2="344.6" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="447.5" y1="340.4" x2="457.5" y2="340.4" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="448.0" cy="344.6" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="452.5" cy="340.3" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="457.0" cy="342.5" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<text x="452.5" y="332.9" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">61.3</text>
+<rect x="481.5" y="239.2" width="46.0" height="235.8" fill="#1f5aa6" stroke="#0f172a" stroke-width="0.8"/>
+<line x1="504.5" y1="242.4" x2="504.5" y2="236.0" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="499.5" y1="242.4" x2="509.5" y2="242.4" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="499.5" y1="236.0" x2="509.5" y2="236.0" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="500.0" cy="240.3" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="504.5" cy="241.7" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="509.0" cy="235.6" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<text x="504.5" y="228.5" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">77.9</text>
+<text x="687.5" y="503.2" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">CUB Val 5-shot</text>
+<rect x="612.5" y="237.1" width="46.0" height="237.9" fill="#d66b19" stroke="#0f172a" stroke-width="0.8"/>
+<line x1="635.5" y1="242.1" x2="635.5" y2="232.1" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="630.5" y1="242.1" x2="640.5" y2="242.1" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="630.5" y1="232.1" x2="640.5" y2="232.1" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="631.0" cy="242.7" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="635.5" cy="233.3" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="640.0" cy="235.2" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<text x="635.5" y="224.6" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">78.3</text>
+<rect x="664.5" y="189.1" width="46.0" height="285.9" fill="#14826d" stroke="#0f172a" stroke-width="0.8"/>
+<line x1="687.5" y1="190.6" x2="687.5" y2="187.5" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="682.5" y1="190.6" x2="692.5" y2="190.6" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="682.5" y1="187.5" x2="692.5" y2="187.5" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="683.0" cy="187.6" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="687.5" cy="189.0" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="692.0" cy="190.7" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<text x="687.5" y="180.0" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">86.0</text>
+<rect x="716.5" y="133.9" width="46.0" height="341.1" fill="#1f5aa6" stroke="#0f172a" stroke-width="0.8"/>
+<line x1="739.5" y1="135.0" x2="739.5" y2="132.8" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="734.5" y1="135.0" x2="744.5" y2="135.0" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="734.5" y1="132.8" x2="744.5" y2="132.8" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="735.0" cy="135.1" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="739.5" cy="133.0" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="744.0" cy="133.7" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<text x="739.5" y="125.3" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">94.9</text>
+<text x="922.5" y="503.2" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">NABirds 5-shot</text>
+<rect x="847.5" y="285.9" width="46.0" height="189.1" fill="#d66b19" stroke="#0f172a" stroke-width="0.8"/>
+<line x1="870.5" y1="290.8" x2="870.5" y2="281.1" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="865.5" y1="290.8" x2="875.5" y2="290.8" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="865.5" y1="281.1" x2="875.5" y2="281.1" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="866.0" cy="291.6" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="870.5" cy="282.9" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="875.0" cy="283.4" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<text x="870.5" y="273.6" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">70.4</text>
+<rect x="899.5" y="236.0" width="46.0" height="239.0" fill="#14826d" stroke="#0f172a" stroke-width="0.8"/>
+<line x1="922.5" y1="238.9" x2="922.5" y2="233.2" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="917.5" y1="238.9" x2="927.5" y2="238.9" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="917.5" y1="233.2" x2="927.5" y2="233.2" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="918.0" cy="239.3" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="922.5" cy="234.5" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="927.0" cy="234.2" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<text x="922.5" y="225.7" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">78.4</text>
+<rect x="951.5" y="157.5" width="46.0" height="317.5" fill="#1f5aa6" stroke="#0f172a" stroke-width="0.8"/>
+<line x1="974.5" y1="158.8" x2="974.5" y2="156.2" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="969.5" y1="158.8" x2="979.5" y2="158.8" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="969.5" y1="156.2" x2="979.5" y2="156.2" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="970.0" cy="157.9" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="974.5" cy="158.6" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<circle cx="979.0" cy="156.1" r="3.0" fill="#ffffff" stroke="#0f172a" stroke-width="1.1"/>
+<text x="974.5" y="148.7" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">91.1</text>
+</svg>

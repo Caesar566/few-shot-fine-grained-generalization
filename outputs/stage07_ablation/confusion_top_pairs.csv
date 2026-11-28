@@ -1,0 +1,41 @@
+dataset,rank,true_species,predicted_species,true_scientific_name,pred_scientific_name,same_taxonomic_genus,confusion_count,true_species_total_queries,pair_error_rate_percent
+NABirds,1,Northern Shoveler,Ring-necked Duck,Spatula clypeata,Aythya collaris,False,7,70,10.0
+NABirds,2,Ruby-crowned Kinglet,Tennessee Warbler,Corthylio calendula,Leiothlypis peregrina,False,6,70,8.57
+NABirds,3,American Black Duck,Double-crested Cormorant,Anas rubripes,Nannopterum auritum,False,6,70,8.57
+NABirds,4,Redhead,Snowy Egret,Aythya americana,Egretta thula,False,5,60,8.33
+NABirds,5,Canvasback,Black Scoter,Aythya valisineria,Melanitta americana,False,5,25,20.0
+NABirds,6,Killdeer,Dunlin,Charadrius vociferus,Calidris alpina,False,5,50,10.0
+NABirds,7,Lesser Scaup,Surf Scoter,Aythya affinis,Melanitta perspicillata,False,5,60,8.33
+NABirds,8,Surfbird,Common Ground Dove,Calidris virgata,Columbina passerina,False,5,45,11.11
+NABirds,9,Black-throated Green Warbler,Lesser Goldfinch,Setophaga virens,Spinus psaltria,False,5,50,10.0
+NABirds,10,Ruby-crowned Kinglet,Oak Titmouse,Corthylio calendula,Baeolophus inornatus,False,5,70,7.14
+NABirds,11,Greater Scaup,Red-necked Grebe,Aythya marila,Podiceps grisegena,False,5,35,14.29
+NABirds,12,Mallard,Ring-necked Pheasant,Anas platyrhynchos,Phasianus colchicus,False,5,55,9.09
+NABirds,13,White-crowned Sparrow,California Towhee,Zonotrichia leucophrys,Melozone crissalis,False,5,75,6.67
+NABirds,14,Semipalmated Sandpiper,Solitary Sandpiper,Calidris pusilla,Tringa solitaria,False,5,45,11.11
+NABirds,15,Northern Waterthrush,Wood Thrush,Parkesia noveboracensis,Hylocichla mustelina,False,5,55,9.09
+NABirds,16,Mourning Dove,Gila Woodpecker,Zenaida macroura,Melanerpes uropygialis,False,5,45,11.11
+NABirds,17,House Sparrow,Brown-headed Nuthatch,Passer domesticus,Sitta pusilla,False,5,60,8.33
+NABirds,18,Carolina Chickadee,Boreal Chickadee,Poecile carolinensis,Poecile hudsonicus,True,5,45,11.11
+NABirds,19,Dunlin,Semipalmated Sandpiper,Calidris alpina,Calidris pusilla,True,5,60,8.33
+NABirds,20,Pine Grosbeak,Northern Mockingbird,Pinicola enucleator,Mimus polyglottos,False,5,60,8.33
+CUB-200-2011,1,090.Red_breasted_Merganser,050.Eared_Grebe,,,False,19,380,5.0
+CUB-200-2011,2,091.Mockingbird,078.Gray_Kingbird,,,False,19,355,5.35
+CUB-200-2011,3,153.Philadelphia_Vireo,179.Tennessee_Warbler,,,False,17,315,5.4
+CUB-200-2011,4,030.Fish_Crow,049.Boat_tailed_Grackle,,,False,15,340,4.41
+CUB-200-2011,5,049.Boat_tailed_Grackle,026.Bronzed_Cowbird,,,False,15,275,5.45
+CUB-200-2011,6,099.Ovenbird,184.Louisiana_Waterthrush,,,False,15,310,4.84
+CUB-200-2011,7,100.Brown_Pelican,090.Red_breasted_Merganser,,,False,14,350,4.0
+CUB-200-2011,8,133.White_throated_Sparrow,132.White_crowned_Sparrow,,,False,14,315,4.44
+CUB-200-2011,9,091.Mockingbird,132.White_crowned_Sparrow,,,False,14,355,3.94
+CUB-200-2011,10,132.White_crowned_Sparrow,133.White_throated_Sparrow,,,False,11,300,3.67
+CUB-200-2011,11,179.Tennessee_Warbler,153.Philadelphia_Vireo,,,False,11,220,5.0
+CUB-200-2011,12,042.Vermilion_Flycatcher,139.Scarlet_Tanager,,,False,11,330,3.33
+CUB-200-2011,13,091.Mockingbird,150.Sage_Thrasher,,,False,11,355,3.1
+CUB-200-2011,14,010.Red_winged_Blackbird,030.Fish_Crow,,,False,10,390,2.56
+CUB-200-2011,15,097.Orchard_Oriole,021.Eastern_Towhee,,,False,9,320,2.81
+CUB-200-2011,16,142.Black_Tern,030.Fish_Crow,,,False,9,280,3.21
+CUB-200-2011,17,059.California_Gull,100.Brown_Pelican,,,False,9,260,3.46
+CUB-200-2011,18,125.Lincoln_Sparrow,117.Clay_colored_Sparrow,,,False,9,340,2.65
+CUB-200-2011,19,121.Grasshopper_Sparrow,125.Lincoln_Sparrow,,,False,9,235,3.83
+CUB-200-2011,20,026.Bronzed_Cowbird,049.Boat_tailed_Grackle,,,False,9,290,3.1

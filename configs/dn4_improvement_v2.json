@@ -1,0 +1,66 @@
+{
+  "experiment_id": "cub_dn4_improvement_v2",
+  "purpose": "Single-factor DN4 local matching ablations, unified episodic adapter training, and disjoint CUB val confirmation without touching CUB test or NABirds",
+  "strict_boundaries": {
+    "allowed_splits": ["train", "val"],
+    "forbidden_splits": ["test", "nabirds"],
+    "overwrite_prior_outputs": false
+  },
+  "data": {
+    "dataset": "cub",
+    "data_root": "data/raw/CUB_200_2011",
+    "splits_dir": "data/splits",
+    "image_size": 224,
+    "train_transform": "RandomResizedCrop(224, scale=(0.2, 1.0)) + RandomHorizontalFlip + ColorJitter(0.15) + Normalize(ImageNet)",
+    "eval_transform": "Resize(257) + CenterCrop(224) + Normalize(ImageNet)"
+  },
+  "validation_plans": {
+    "parameter_selection_plan": {
+      "role": "Select Top-k, local descriptor weighting, background suppression, fusion parameters, and best training epoch",
+      "split": "val",
+      "n_way": 5,
+      "shots": [1, 5],
+      "n_query": 1,
+      "episodes_per_seed": 30,
+      "seeds": [42, 43, 44],
+      "episode_seed_offset": 10000,
+      "episode_seeds": [10042, 10043, 10044],
+      "reuse_dir": "outputs/cub_dn4_fusion_v1/episodes"
+    },
+    "independent_confirmation_plan": {
+      "role": "Confirm selected local matching and trained models on disjoint CUB val episodes (not a novel-class test set)",
+      "split": "val",
+      "n_way": 5,
+      "shots": [1, 5],
+      "n_query": 1,
+      "episodes_per_seed": 30,
+      "seeds": [42, 43, 44],
+      "episode_seed_offset": 30000,
+      "episode_seeds": [30042, 30043, 30044],
+      "episodes_dir": "outputs/cub_dn4_improvement_v2/episodes"
+    }
+  },
+  "unified_training_protocol": {
+    "backbone": "resnet18",
+    "pretrained": true,
+    "weight_source": "ResNet18_Weights.IMAGENET1K_V1",
+    "adapter": true,
+    "trainable_scope": "adapter",
+    "trainable_parameters": 262144,
+    "trainable_parameter_names": ["adapter.weight"],
+    "optimizer": "Adam",
+    "learning_rate": 0.0001,
+    "epochs": 4,
+    "train_episodes_per_epoch": 40,
+    "total_train_episodes_per_run": 160,
+    "eval_episodes_per_epoch": 30,
+    "seeds": [42, 43, 44],
+    "shots": [1, 5],
+    "n_way": 5,
+    "n_query": 1
+  },
+  "outputs": {
+    "diagnostics_dir": "outputs/cub_dn4_diagnostics_v2",
+    "improvement_dir": "outputs/cub_dn4_improvement_v2"
+  }
+}

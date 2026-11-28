@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="540" viewBox="0 0 1160 540" font-family="Arial, Helvetica, sans-serif">
+<rect width="1160" height="540" fill="#ffffff"/>
+<text x="580.0" y="31.9" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="bold">Ablation C: 5-Way 1-Shot Episodic Training Budget Convergence &amp; Cross-Dataset Transfer</text>
+<text x="580.0" y="52.2" font-size="12" fill="#64748b" text-anchor="middle">Nested-prefix Adam (lr=1e-4, constant) on CUB Clean Train; Seeds 42, 43, 44 (Mean ± 1 SD)</text>
+<text x="309.0" y="78.5" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">(a) Source-Domain Val Selection Trajectory (0–800 Episodes)</text>
+<line x1="78.0" y1="455.0" x2="540.0" y2="455.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="70.0" y="458.5" font-size="10" fill="#64748b" text-anchor="end">74%</text>
+<line x1="78.0" y1="395.0" x2="540.0" y2="395.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="70.0" y="398.5" font-size="10" fill="#64748b" text-anchor="end">77%</text>
+<line x1="78.0" y1="335.0" x2="540.0" y2="335.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="70.0" y="338.5" font-size="10" fill="#64748b" text-anchor="end">80%</text>
+<line x1="78.0" y1="275.0" x2="540.0" y2="275.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="70.0" y="278.5" font-size="10" fill="#64748b" text-anchor="end">83%</text>
+<line x1="78.0" y1="215.0" x2="540.0" y2="215.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="70.0" y="218.5" font-size="10" fill="#64748b" text-anchor="end">86%</text>
+<line x1="78.0" y1="155.0" x2="540.0" y2="155.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="70.0" y="158.5" font-size="10" fill="#64748b" text-anchor="end">89%</text>
+<line x1="78.0" y1="95.0" x2="540.0" y2="95.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="70.0" y="98.5" font-size="10" fill="#64748b" text-anchor="end">92%</text>
+<line x1="78.0" y1="95.0" x2="78.0" y2="455.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="78.0" y="476.5" font-size="10" fill="#0f172a" text-anchor="middle">0</text>
+<line x1="130.0" y1="95.0" x2="130.0" y2="455.0" stroke="#e2e8f0" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="130.0" y="476.5" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">90</text>
+<line x1="193.5" y1="95.0" x2="193.5" y2="455.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="193.5" y="476.5" font-size="10" fill="#0f172a" text-anchor="middle">200</text>
+<line x1="309.0" y1="95.0" x2="309.0" y2="455.0" stroke="#e2e8f0" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="309.0" y="476.5" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">400</text>
+<line x1="424.5" y1="95.0" x2="424.5" y2="455.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="424.5" y="476.5" font-size="10" fill="#0f172a" text-anchor="middle">600</text>
+<line x1="540.0" y1="95.0" x2="540.0" y2="455.0" stroke="#e2e8f0" stroke-width="1.0" stroke-dasharray="5,4"/>
+<text x="540.0" y="476.5" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="bold">800</text>
+<line x1="78.0" y1="95.0" x2="78.0" y2="455.0" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="78.0" y1="455.0" x2="540.0" y2="455.0" stroke="#0f172a" stroke-width="1.5"/>
+<text x="309.0" y="499.2" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">Training Episodes Seen (5-way 1-shot)</text>
+<polyline points="78.0,455.0 95.3,417.4 112.7,398.2 130.0,383.0 164.6,361.4 193.5,351.0 251.2,347.0 309.0,331.8 424.5,328.6 540.0,319.8" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+<polyline points="78.0,423.0 95.3,370.2 112.7,333.4 130.0,328.6 164.6,323.0 193.5,322.2 251.2,303.8 309.0,310.2 424.5,299.0 540.0,299.8" fill="none" stroke="#86efac" stroke-width="1.5"/>
+<polyline points="78.0,450.2 95.3,405.4 112.7,355.0 130.0,347.0 164.6,320.6 193.5,311.8 251.2,302.2 309.0,279.8 424.5,282.2 540.0,278.2" fill="none" stroke="#fdba74" stroke-width="1.5"/>
+<polyline points="78.0,447.5 95.3,397.7 112.7,362.2 130.0,352.9 164.6,335.0 193.5,328.3 251.2,317.7 309.0,307.3 424.5,303.3 540.0,299.3" fill="none" stroke="#1f5aa6" stroke-width="2.8"/>
+<circle cx="78.0" cy="447.5" r="3.5" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="95.3" cy="397.7" r="3.5" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="112.7" cy="362.2" r="3.5" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="130.0" cy="352.9" r="3.5" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="164.6" cy="335.0" r="3.5" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="193.5" cy="328.3" r="3.5" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="251.2" cy="317.7" r="3.5" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="309.0" cy="307.3" r="3.5" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="424.5" cy="303.3" r="3.5" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="540.0" cy="299.3" r="3.5" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<text x="875.0" y="78.5" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="bold">(b) 600-Episode CUB Val vs NABirds Transfer by Budget</text>
+<line x1="635.0" y1="455.0" x2="1115.0" y2="455.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="627.0" y="458.5" font-size="10" fill="#64748b" text-anchor="end">68%</text>
+<line x1="635.0" y1="395.0" x2="1115.0" y2="395.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="627.0" y="398.5" font-size="10" fill="#64748b" text-anchor="end">73%</text>
+<line x1="635.0" y1="335.0" x2="1115.0" y2="335.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="627.0" y="338.5" font-size="10" fill="#64748b" text-anchor="end">78%</text>
+<line x1="635.0" y1="275.0" x2="1115.0" y2="275.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="627.0" y="278.5" font-size="10" fill="#64748b" text-anchor="end">83%</text>
+<line x1="635.0" y1="215.0" x2="1115.0" y2="215.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="627.0" y="218.5" font-size="10" fill="#64748b" text-anchor="end">88%</text>
+<line x1="635.0" y1="155.0" x2="1115.0" y2="155.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="627.0" y="158.5" font-size="10" fill="#64748b" text-anchor="end">93%</text>
+<line x1="635.0" y1="95.0" x2="1115.0" y2="95.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="627.0" y="98.5" font-size="10" fill="#64748b" text-anchor="end">98%</text>
+<line x1="685.5" y1="95.0" x2="685.5" y2="455.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="685.5" y="476.9" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="bold">C0 (0)</text>
+<line x1="811.8" y1="95.0" x2="811.8" y2="455.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="811.8" y="476.9" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="bold">C1 (90)</text>
+<line x1="938.2" y1="95.0" x2="938.2" y2="455.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="938.2" y="476.9" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="bold">C2 (400)</text>
+<line x1="1064.5" y1="95.0" x2="1064.5" y2="455.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="1064.5" y="476.9" font-size="11" fill="#0f172a" text-anchor="middle" font-weight="bold">C3 (800)</text>
+<line x1="635.0" y1="95.0" x2="635.0" y2="455.0" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="635.0" y1="455.0" x2="1115.0" y2="455.0" stroke="#0f172a" stroke-width="1.5"/>
+<text x="875.0" y="499.2" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="bold">Training Episode Budget Checkpoint</text>
+<line x1="685.5" y1="395.2" x2="685.5" y2="395.2" stroke="#1f5aa6" stroke-width="1.4"/>
+<text x="693.5" y="387.3" font-size="9" fill="#1f5aa6" text-anchor="start" font-weight="bold">73.0</text>
+<line x1="811.8" y1="344.8" x2="811.8" y2="337.4" stroke="#1f5aa6" stroke-width="1.4"/>
+<text x="819.8" y="333.3" font-size="9" fill="#1f5aa6" text-anchor="start" font-weight="bold">77.5</text>
+<line x1="938.2" y1="312.9" x2="938.2" y2="307.6" stroke="#1f5aa6" stroke-width="1.4"/>
+<text x="946.2" y="302.4" font-size="9" fill="#1f5aa6" text-anchor="start" font-weight="bold">80.1</text>
+<line x1="1064.5" y1="299.2" x2="1064.5" y2="297.1" stroke="#1f5aa6" stroke-width="1.4"/>
+<text x="1072.5" y="290.3" font-size="9" fill="#1f5aa6" text-anchor="start" font-weight="bold">81.1</text>
+<polyline points="685.5,395.2 811.8,341.1 938.2,310.2 1064.5,298.1" fill="none" stroke="#1f5aa6" stroke-width="2.5"/>
+<circle cx="685.5" cy="395.2" r="4.0" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="811.8" cy="341.1" r="4.0" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="938.2" cy="310.2" r="4.0" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="1064.5" cy="298.1" r="4.0" fill="#1f5aa6" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="635.0" y1="519.0" x2="653.0" y2="519.0" stroke="#1f5aa6" stroke-width="2.5"/>
+<text x="658.0" y="522.5" font-size="10" fill="#0f172a" text-anchor="start" font-weight="bold">CUB Val 1-shot</text>
+<line x1="685.5" y1="391.6" x2="685.5" y2="391.6" stroke="#d66b19" stroke-width="1.4"/>
+<text x="693.5" y="407.8" font-size="9" fill="#d66b19" text-anchor="start" font-weight="bold">73.3</text>
+<line x1="811.8" y1="348.7" x2="811.8" y2="346.3" stroke="#d66b19" stroke-width="1.4"/>
+<text x="819.8" y="363.6" font-size="9" fill="#d66b19" text-anchor="start" font-weight="bold">77.0</text>
+<line x1="938.2" y1="334.1" x2="938.2" y2="327.7" stroke="#d66b19" stroke-width="1.4"/>
+<text x="946.2" y="347.1" font-size="9" fill="#d66b19" text-anchor="start" font-weight="bold">78.3</text>
+<line x1="1064.5" y1="327.0" x2="1064.5" y2="321.2" stroke="#d66b19" stroke-width="1.4"/>
+<text x="1072.5" y="340.3" font-size="9" fill="#d66b19" text-anchor="start" font-weight="bold">78.9</text>
+<polyline points="685.5,391.6 811.8,347.5 938.2,330.9 1064.5,324.1" fill="none" stroke="#d66b19" stroke-width="2.5"/>
+<circle cx="685.5" cy="391.6" r="4.0" fill="#d66b19" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="811.8" cy="347.5" r="4.0" fill="#d66b19" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="938.2" cy="330.9" r="4.0" fill="#d66b19" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="1064.5" cy="324.1" r="4.0" fill="#d66b19" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="757.0" y1="519.0" x2="775.0" y2="519.0" stroke="#d66b19" stroke-width="2.5"/>
+<text x="780.0" y="522.5" font-size="10" fill="#0f172a" text-anchor="start" font-weight="bold">NABirds 1-shot</text>
+<line x1="685.5" y1="184.0" x2="685.5" y2="184.0" stroke="#14826d" stroke-width="1.4"/>
+<text x="693.5" y="176.1" font-size="9" fill="#14826d" text-anchor="start" font-weight="bold">90.6</text>
+<line x1="811.8" y1="179.3" x2="811.8" y2="178.0" stroke="#14826d" stroke-width="1.4"/>
+<text x="819.8" y="170.8" font-size="9" fill="#14826d" text-anchor="start" font-weight="bold">91.0</text>
+<line x1="938.2" y1="169.8" x2="938.2" y2="164.8" stroke="#14826d" stroke-width="1.4"/>
+<text x="946.2" y="159.4" font-size="9" fill="#14826d" text-anchor="start" font-weight="bold">92.0</text>
+<line x1="1064.5" y1="163.8" x2="1064.5" y2="161.6" stroke="#14826d" stroke-width="1.4"/>
+<text x="1072.5" y="154.8" font-size="9" fill="#14826d" text-anchor="start" font-weight="bold">92.4</text>
+<polyline points="685.5,184.0 811.8,178.7 938.2,167.3 1064.5,162.7" fill="none" stroke="#14826d" stroke-width="2.5"/>
+<circle cx="685.5" cy="184.0" r="4.0" fill="#14826d" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="811.8" cy="178.7" r="4.0" fill="#14826d" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="938.2" cy="167.3" r="4.0" fill="#14826d" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="1064.5" cy="162.7" r="4.0" fill="#14826d" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="879.0" y1="519.0" x2="897.0" y2="519.0" stroke="#14826d" stroke-width="2.5"/>
+<text x="902.0" y="522.5" font-size="10" fill="#0f172a" text-anchor="start" font-weight="bold">CUB Val 5-shot*</text>
+<line x1="685.5" y1="196.8" x2="685.5" y2="196.8" stroke="#c43b3b" stroke-width="1.4"/>
+<text x="693.5" y="212.9" font-size="9" fill="#c43b3b" text-anchor="start" font-weight="bold">89.5</text>
+<line x1="811.8" y1="193.5" x2="811.8" y2="191.8" stroke="#c43b3b" stroke-width="1.4"/>
+<text x="819.8" y="208.8" font-size="9" fill="#c43b3b" text-anchor="start" font-weight="bold">89.9</text>
+<line x1="938.2" y1="186.4" x2="938.2" y2="181.8" stroke="#c43b3b" stroke-width="1.4"/>
+<text x="946.2" y="200.2" font-size="9" fill="#c43b3b" text-anchor="start" font-weight="bold">90.6</text>
+<line x1="1064.5" y1="180.5" x2="1064.5" y2="179.8" stroke="#c43b3b" stroke-width="1.4"/>
+<text x="1072.5" y="196.3" font-size="9" fill="#c43b3b" text-anchor="start" font-weight="bold">90.9</text>
+<polyline points="685.5,196.8 811.8,192.7 938.2,184.1 1064.5,180.1" fill="none" stroke="#c43b3b" stroke-width="2.5"/>
+<circle cx="685.5" cy="196.8" r="4.0" fill="#c43b3b" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="811.8" cy="192.7" r="4.0" fill="#c43b3b" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="938.2" cy="184.1" r="4.0" fill="#c43b3b" stroke="#ffffff" stroke-width="1.0"/>
+<circle cx="1064.5" cy="180.1" r="4.0" fill="#c43b3b" stroke="#ffffff" stroke-width="1.0"/>
+<line x1="1001.0" y1="519.0" x2="1019.0" y2="519.0" stroke="#c43b3b" stroke-width="2.5"/>
+<text x="1024.0" y="522.5" font-size="10" fill="#0f172a" text-anchor="start" font-weight="bold">NABirds 5-shot*</text>
+</svg>

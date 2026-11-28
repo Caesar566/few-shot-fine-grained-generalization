@@ -1,0 +1,6 @@
+true_episode_slot,pred_slot_0,pred_slot_1,pred_slot_2,pred_slot_3,pred_slot_4
+slot_0,2357,165,175,145,158
+slot_1,165,2304,195,152,184
+slot_2,177,160,2320,171,172
+slot_3,161,142,215,2332,150
+slot_4,182,187,151,163,2317

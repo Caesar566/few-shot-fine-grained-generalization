@@ -9,7 +9,10 @@ from torch import nn
 
 from pattern_recognition_coursework.models.backbones.resnet import make_backbone, spatial_features
 from pattern_recognition_coursework.models.metrics.context import FullContextEmbedding
-from pattern_recognition_coursework.models.metrics.local import local_descriptor_scores
+from pattern_recognition_coursework.models.metrics.local import (
+    VALID_LOCAL_MODES,
+    local_descriptor_scores,
+)
 
 from pattern_recognition_coursework.models.metrics.episode import (
     prototype_scores,
@@ -33,6 +36,8 @@ class FewShotModel(nn.Module):
         local_weight: float = 0.5,
         fce_steps: int = 5,
         adapter: bool = False,
+        fusion_scale: str = "raw",
+        local_mode: str = "baseline",
     ):
         super().__init__()
         if method not in {"protonet", "matchingnet", "matchingnet_fce", "dn4", "global_local"}:
@@ -49,6 +54,10 @@ class FewShotModel(nn.Module):
             raise ValueError("local_k 必须是正整数")
         if not 0 <= local_weight <= 1:
             raise ValueError("local_weight 必须在 [0, 1] 内")
+        if fusion_scale not in {"raw", "class_zscore"}:
+            raise ValueError("fusion_scale 必须为 raw 或 class_zscore")
+        if local_mode not in VALID_LOCAL_MODES:
+            raise ValueError(f"未知局部匹配模式: {local_mode}")
         if isinstance(fce_steps, bool) or not isinstance(fce_steps, int) or fce_steps < 1:
             raise ValueError("fce_steps 必须是正整数")
         if method == "dn4" and episode_standardization:
@@ -59,6 +68,8 @@ class FewShotModel(nn.Module):
         self.shrinkage = shrinkage
         self.local_k = local_k
         self.local_weight = local_weight
+        self.fusion_scale = fusion_scale
+        self.local_mode = local_mode
         self.backbone = make_backbone(pretrained, backbone_weights, backbone_prefix)
         self.backbone_load_info = self.backbone.backbone_load_info
         self.context = FullContextEmbedding(512, fce_steps) if method == "matchingnet_fce" else None
@@ -73,6 +84,8 @@ class FewShotModel(nn.Module):
             "backbone_prefix": backbone_prefix, "local_k": local_k,
             "local_weight": local_weight, "fce_steps": fce_steps,
             "adapter": adapter,
+            "fusion_scale": fusion_scale,
+            "local_mode": local_mode,
         }
         log_temperature = torch.tensor(math.log(temperature))
         if learnable_temperature:
@@ -121,7 +134,9 @@ class FewShotModel(nn.Module):
         temperature = self.log_temperature.clamp(math.log(1e-3), math.log(1e3)).exp()
         local_scores = None
         if self.method in {"dn4", "global_local"}:
-            local_scores = local_descriptor_scores(support, query, n_way, k_shot, self.local_k)
+            local_scores = local_descriptor_scores(
+                support, query, n_way, k_shot, self.local_k, self.local_mode
+            )
             if self.method == "dn4":
                 return local_scores / temperature
             support, query = support.mean(dim=(-1, -2)), query.mean(dim=(-1, -2))
@@ -134,6 +149,9 @@ class FewShotModel(nn.Module):
                 support, query, n_way, k_shot, self.metric, self.shrinkage
             )
             if local_scores is not None:
+                if self.fusion_scale == "class_zscore":
+                    scores = self._align_class_scores(scores)
+                    local_scores = self._align_class_scores(local_scores)
                 scores = (1 - self.local_weight) * scores + self.local_weight * local_scores
             return scores / temperature
 
@@ -147,3 +165,10 @@ class FewShotModel(nn.Module):
         probabilities = attention.new_zeros(query_count, n_way)
         probabilities.scatter_add_(1, labels.expand(query_count, -1), attention)
         return probabilities.clamp_min(1e-12).log()
+
+    @staticmethod
+    def _align_class_scores(scores: torch.Tensor) -> torch.Tensor:
+        """Align both branches per query across candidate classes without labels."""
+        centered = scores - scores.mean(dim=-1, keepdim=True)
+        scale = centered.square().mean(dim=-1, keepdim=True).sqrt().clamp_min(1e-6)
+        return centered / scale

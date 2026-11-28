@@ -1,0 +1,57 @@
+{
+  "schema_version": 2,
+  "experiment": "cub_dn4_diagnostics_and_ablation_v2",
+  "config_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\configs\\dn4_diagnostics_ablation_v2.json",
+  "config_sha256": "25a3d1196b73b28112478ef5e8644199ce98621a27842807ac9c4ab1b822967e",
+  "code_fingerprint_sha256": "b6bf3be18b502e27cd9a8e9d7c4b1528f8bd90e35d9ad8b74b72e3d4be5ff048",
+  "split_sha256": {
+    "train": "8ae8741fb9bc7930e2642ed2e33674f79d19b9e89428f7be7bfc07840ce71f5b",
+    "val": "8f5b47df130fbec258dd39ed2452d29029768289b8b2b7ad910df6ac0a8e8e00"
+  },
+  "backbone_load_info": {
+    "source": "torchvision",
+    "weights": "ResNet18_Weights.IMAGENET1K_V1",
+    "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+    "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+  },
+  "plan_disjointness_check": {
+    "1shot_exact_or_unordered_batch_overlap": 0,
+    "5shot_exact_or_unordered_batch_overlap": 0
+  },
+  "disagreement_summary": {
+    "1shot": {
+      "total_queries": 450,
+      "counts": {
+        "both_wrong": 103,
+        "global_right_dn4_wrong": 47,
+        "both_correct": 288,
+        "dn4_right_global_wrong": 12
+      },
+      "global_right_dn4_wrong_fixed_by_norm_gate": 43,
+      "global_right_dn4_wrong_fixed_by_norm_weighted": 36,
+      "global_right_dn4_wrong_fix_rate_gate": 0.9148936170212766
+    },
+    "5shot": {
+      "total_queries": 450,
+      "counts": {
+        "both_correct": 365,
+        "both_wrong": 21,
+        "global_right_dn4_wrong": 49,
+        "dn4_right_global_wrong": 15
+      },
+      "global_right_dn4_wrong_fixed_by_norm_gate": 37,
+      "global_right_dn4_wrong_fixed_by_norm_weighted": 32,
+      "global_right_dn4_wrong_fix_rate_gate": 0.7551020408163265
+    }
+  },
+  "outputs": {
+    "spatial_grid_7x7_stats": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_diagnostics_v2\\spatial_grid_7x7_stats.csv",
+    "region_and_bbox_summary": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_diagnostics_v2\\region_and_bbox_summary.csv",
+    "topk_similarity_distribution": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_diagnostics_v2\\topk_similarity_distribution.csv",
+    "support_query_distribution_stats": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_diagnostics_v2\\support_query_distribution_stats.csv",
+    "case_analysis_samples": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_diagnostics_v2\\case_analysis_samples.csv",
+    "ablation_episode_metrics": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_diagnostics_v2\\ablation_episode_metrics.csv",
+    "ablation_seed_summary": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_diagnostics_v2\\ablation_seed_summary.csv",
+    "ablation_overall_summary": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_diagnostics_v2\\ablation_overall_summary.csv"
+  }
+}

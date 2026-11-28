@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "initialization": "simclr",
+  "seed": 44,
+  "best_epoch": 49,
+  "best_validation_accuracy": 0.7032,
+  "total_training_seconds": 2080.4482383000013,
+  "best_checkpoint": "outputs/stage07_ablation/backbone/runs/supervised_simclr_seed44/checkpoints/best.pth",
+  "best_checkpoint_sha256": "181ba637a35518d2331e5dbb17ce4da8863d576ad0bfb2a4ea46248232947415",
+  "backbone_export": "outputs/stage07_ablation/backbone/runs/supervised_simclr_seed44/checkpoints/backbone_best.pth",
+  "backbone_export_sha256": "2d9f06f463cbbe8a0fb74bd8eafb9a6dc872318786c0a6e90f11256201bab8cf"
+}

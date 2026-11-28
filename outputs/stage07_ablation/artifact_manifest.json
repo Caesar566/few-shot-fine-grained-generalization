@@ -1,0 +1,220 @@
+{
+  "total_artifacts": 43,
+  "artifacts": [
+    {
+      "path": "outputs/stage07_ablation/experiment_inventory.csv",
+      "bytes": 127347,
+      "sha256": "72e83bed9c1d495b9e22eb1aa365db78f7226744dd54fa61cc7d89989f35e97a"
+    },
+    {
+      "path": "outputs/stage07_ablation/backbone_ablation.csv",
+      "bytes": 3366,
+      "sha256": "275577b2e4f6a2990ad32bb704c0c3060749f9991287bc6d9f75ffcdd0d65294"
+    },
+    {
+      "path": "outputs/stage07_ablation/distance_ablation.csv",
+      "bytes": 6555,
+      "sha256": "37bec3302b9a5421c6ae4fdc9bc9e8d0cde235a5bf075c9d52d52806531a3314"
+    },
+    {
+      "path": "outputs/stage07_ablation/training_budget_ablation.csv",
+      "bytes": 4329,
+      "sha256": "c9029f01cef12dc0f6a207e27405edf712e2e00e3707eb56f638802d79423647"
+    },
+    {
+      "path": "outputs/stage07_ablation/representation_ablation.csv",
+      "bytes": 10241,
+      "sha256": "e7c3ab988fc3ac49e4e9149fbc4ae06c94b8e7b7c59c94f687cc0501a314804c"
+    },
+    {
+      "path": "outputs/stage07_ablation/seed_summary.csv",
+      "bytes": 78070,
+      "sha256": "f7d38caace1965da3a94574e75019a669aab756f965a8cf616df38d89eb33b58"
+    },
+    {
+      "path": "outputs/stage07_ablation/overall_summary.csv",
+      "bytes": 22121,
+      "sha256": "154dd11b1d33eb8d08f7260662f58c01aaea7cb1f88ff2605b61aa8f6d5f1a6f"
+    },
+    {
+      "path": "outputs/stage07_ablation/significance_tests.csv",
+      "bytes": 63212,
+      "sha256": "bffa6708d2ecb690a59edc59ac2d85ea9640040b7a0e2f29f8b0bef0326d3942"
+    },
+    {
+      "path": "outputs/stage07_ablation/generalization_gap.csv",
+      "bytes": 7277,
+      "sha256": "49fa0ab1a7ba13e907301105eff6f20af0d4dee11089a4c534a69cc283e41a64"
+    },
+    {
+      "path": "outputs/stage07_ablation/metrics_summary.csv",
+      "bytes": 13851,
+      "sha256": "c54f00fd36bfa2d8d29aaa8346ab4f3b9151fb2b8500ed257641536e775794a6"
+    },
+    {
+      "path": "outputs/stage07_ablation/confusion_matrix_cub_val_species.csv",
+      "bytes": 7268,
+      "sha256": "e0892f043c6784458970cbcda03c030a68b7e3a54859a0276f7939a5c3fb0162"
+    },
+    {
+      "path": "outputs/stage07_ablation/confusion_matrix_nabirds_species.csv",
+      "bytes": 212391,
+      "sha256": "bab6fdeaf706a24030d8c6f4f22b306ed2c0eced5467ebe25de40a2ee187c867"
+    },
+    {
+      "path": "outputs/stage07_ablation/confusion_matrix_episode_slots.csv",
+      "bytes": 224,
+      "sha256": "136806452f6e6c72011b3c033613f9d2ca28cea77a296d175e4265d15b420f8b"
+    },
+    {
+      "path": "outputs/stage07_ablation/confusion_top_pairs.csv",
+      "bytes": 3681,
+      "sha256": "f570dc108e587280e5f7bf348ff102ab30367c49a0ec5e2ea34d126b97e2b579"
+    },
+    {
+      "path": "outputs/stage07_ablation/failure_analysis.md",
+      "bytes": 13482,
+      "sha256": "9c7b162a00a96d987d341adae57cf219e4dd0fb82795a10e0ff4fff840ca5c16"
+    },
+    {
+      "path": "outputs/stage07_ablation/STAGE07_FINAL_ACCEPTANCE.md",
+      "bytes": 8385,
+      "sha256": "2332fc443f595c0c250e33c8d435e87307ba500ec8659919b5980b41181f48ee"
+    },
+    {
+      "path": "outputs/stage07_ablation/STAGE07_R1_STATISTICAL_AUDIT.md",
+      "bytes": 8948,
+      "sha256": "29555537baa297eb324280b213271c3daffcffb43848d46de9600bddddbf5599"
+    },
+    {
+      "path": "docs/stage07_ablation.md",
+      "bytes": 6624,
+      "sha256": "c02756b8bbf9b4307b2233d60098f34c3a489188ae9e6a886bc76531e7a91214"
+    },
+    {
+      "path": "docs/COURSE_REQUIREMENTS_CHECKLIST.md",
+      "bytes": 5571,
+      "sha256": "cf2451cff3d29d9ff750fdfbac791f296121d36e6b816edf27a4707c05f4ffdb"
+    },
+    {
+      "path": "configs/stage07_ablation.json",
+      "bytes": 3359,
+      "sha256": "e4f1ccc6cfbf4454e69ba3102fa3232c18cacefaabb40342ce6e57327239b6c3"
+    },
+    {
+      "path": "scripts/run_stage07_ablation.py",
+      "bytes": 7083,
+      "sha256": "a1023f2af5e282f3d760066152e26b2119840b8b4f4ebd5d8c2f37bb017a12bf"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig01_backbone_ablation.pdf",
+      "bytes": 141483,
+      "sha256": "5837efc68d0af2ea332a750bbfd5e146c661a3a7eea3ca8d706903f84792de9e"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig01_backbone_ablation.png",
+      "bytes": 68773,
+      "sha256": "272a147359dfaa4921b611247aeeff865233dca0c5ffd97a64bff3304c3cb844"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig01_backbone_ablation.svg",
+      "bytes": 12277,
+      "sha256": "ea5b92a1ed9d583c4f97aabd5ad0d0c3b12f12f4e83e323acbe61b6529c43db9"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig02_distance_ablation.pdf",
+      "bytes": 140161,
+      "sha256": "1bc790398125df6368e4ef062d4014d4c175239df509077266d8b5277ee02ee4"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig02_distance_ablation.png",
+      "bytes": 70793,
+      "sha256": "d3c52604aedbd10d0fc3670d2c2a8eaf86c0b4652af10867633123bed43b0b92"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig02_distance_ablation.svg",
+      "bytes": 12265,
+      "sha256": "f6f098ab8d308917c806f8fe88588bcc112edaf486507333845e917c6b7f75d5"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig03_training_budget_curve.pdf",
+      "bytes": 165403,
+      "sha256": "0731338eaeb48c98db4f5f28087a2839a57a00ffb19eabc2436c39a84b6491b4"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig03_training_budget_curve.png",
+      "bytes": 102176,
+      "sha256": "a8983c940da954ca0f8b7c0dd17cd0cef9a2cd0a7ea8e54bf58ad73c1748b3ba"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig03_training_budget_curve.svg",
+      "bytes": 13542,
+      "sha256": "004fc961a35de765707e08c61976c40cc0c6831f86f72cf95006b049247ff4d1"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig04_representation_ablation.pdf",
+      "bytes": 143165,
+      "sha256": "a5952f9e4a2fb887d9409f908204e2396b7f69ab5ad5e59a1cbb14b1b591175d"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig04_representation_ablation.png",
+      "bytes": 72977,
+      "sha256": "0f40e0fd3318614e798ddcfed5ad1227b6860c7de880a906b20e51438c542505"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig04_representation_ablation.svg",
+      "bytes": 12278,
+      "sha256": "523bd517f3d7850c34e989a39a3f39310defd70ee7d80008a41c73da03ed413e"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig05_generalization_gap.pdf",
+      "bytes": 146356,
+      "sha256": "570cf6b2e85fa9bc7f23702bcf9611a84a060d0e05155d3a526ed1868d4c3909"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig05_generalization_gap.png",
+      "bytes": 69095,
+      "sha256": "aff1a2eb9ee81e4864af263e7a22d5ea0c1a453f7c993123dcb001e48fe5f239"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig05_generalization_gap.svg",
+      "bytes": 10247,
+      "sha256": "de91fc603f7342ed32840267106c70f39a048f03c6ff1ca4f8798229cc2a2e90"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig06_confusion_matrix_heatmap.pdf",
+      "bytes": 208652,
+      "sha256": "b2e5110af68256a5314a3b293569afb2832bd658039d07ce05855d1781b9b730"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig06_confusion_matrix_heatmap.png",
+      "bytes": 160845,
+      "sha256": "04fd8d9be67c0b7fb094efbbdfbc1161032d094dff92a0264836264c4f7d096e"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig06_confusion_matrix_heatmap.svg",
+      "bytes": 38437,
+      "sha256": "326e0faf526ef0b0afc9f4a67d2935791cf727f16e4df4ef82b8f382fa477a76"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig07_failure_cases_panel.pdf",
+      "bytes": 523526,
+      "sha256": "351cee5854f40b00bf8f6b5a5945f7179a71e1efe55278b8589556b8ee9b9063"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig07_failure_cases_panel.png",
+      "bytes": 1836285,
+      "sha256": "2a52ffb49b37f2d3dff003316d588f63f74f809a6be75471973e9c3174ff7939"
+    },
+    {
+      "path": "outputs/stage07_ablation/figures/fig07_failure_cases_panel.svg",
+      "bytes": 3270,
+      "sha256": "1e335d46c921dc69c498cb15cc0e87452e3b00a7607048490fe6ea993742eddb"
+    },
+    {
+      "path": "outputs/stage07_ablation/run_record.json",
+      "bytes": 690,
+      "sha256": "aa17894e95118df0192d3db1f4c74dcc1eccbc6b78a834247b996cd0767e028b"
+    }
+  ]
+}

@@ -2,9 +2,34 @@
 
 工程以 [开题报告](docs/reference/A03_模式识别开题报告.pdf) 为研究协议。主线是 ResNet-18 + ProtoNet 全局原型、DN4 式局部描述子匹配及两者融合；Matching Networks、监督最近类中心、距离与预训练来源是对照。**5 个百分点是 NABirds 跨数据集测试的研究目标，当前没有正式实验结论。**
 
+---
+
+## 核心科研档案与最终报告导航
+
+| 导航条目 | 文件路径 | 作用与结论概述 |
+| :--- | :--- | :--- |
+| **全周期实验最终索引** | [`FINAL_EXPERIMENT_INDEX.md`](FINAL_EXPERIMENT_INDEX.md) | Stage 1 至 Stage 3 实验演进全貌、48 个统一训练检查点清单及核心候选模型准入状态 |
+| **2026-11-09 研究状态快照** | [`RESEARCH_STATUS_20261109_FINAL.md`](RESEARCH_STATUS_20261109_FINAL.md) | 2026-11-09 终版全景报告：涵盖研究目标、数据集规范、正式模型、真实评测指标与后续规划 |
+| **模型定义真实性与参数审计** | [`MODEL_DEFINITION_AUDIT.md`](MODEL_DEFINITION_AUDIT.md) | 从代码与 48 个检查点物理核验模型架构，澄清 D2 真实数学定义、澄清 M3c 固定权重属性与 262k 参数量 |
+| **实验结果重新核算与对齐报告** | [`EXPERIMENT_RESULT_RECONCILIATION.md`](EXPERIMENT_RESULT_RECONCILIATION.md) | 基于 2,880 行逐 Episode 记录重新核算 8 种模型指标，消除跨文档数据分歧，审计 Episode 独立性 |
+| **数据划分一致性审计报告** | [`reports/DATA_SPLIT_AUDIT.md`](reports/DATA_SPLIT_AUDIT.md) | 澄清 CUB train (5,890) / val (2,947) 真实划分，查明报告笔误根因，确立正式数据清单 |
+| **工程清理与维护日志** | [`reports/CLEANUP_LOG.md`](reports/CLEANUP_LOG.md) | 记录临时缓存清理范围、保留科研资产清单与工程磁盘体积变化 |
+| **工程目录与存储隔离审计报告** | [`reports/DRIVE_LOCATION_AUDIT.md`](reports/DRIVE_LOCATION_AUDIT.md) | 审计工程路径、虚拟环境、预训练权重与缓存，确认全量严格位于 D 盘，C 盘零泄漏 |
+| **文档总导航** | [`reports/README.md`](reports/README.md) | 统一研发文档索引中心 |
+
+---
+
+## 当前进度（2026-11-13）
+
+已完成 8 种模型的 CUB 统一训练（两种 shot、三个种子，共 48 份检查点）。最新错误分析复跑了全局 ProtoNet 与范数门控融合的 12 份检查点，导出 144 条错误记录，覆盖 134 张图像。融合相对全局基线的验证差为 +1.56 / +0.67 个百分点，两组配对 95% 置信区间均包含零。[工程目录与进度](PROJECT_STATUS.md) · [错误分析](reports/cub_candidate_error_analysis_2026-11-13.md)
+
+## Stage 07 实验成果
+
+四组消融、种子 42/43/44 的结果与统计检验见 [Stage 07 验收报告](outputs/stage07_ablation/STAGE07_FINAL_ACCEPTANCE.md)。运行方法与数据协议见 [Stage 07 复现说明](docs/stage07_ablation.md)。
+
 ## 已实现
 
-- CUB-200-2011 的 100/50/50 类清单、官方元数据校验、可重复且 support/query 无交集的 episode 计划。
+- CUB-200-2011 的 100/50/50 类清单（train: 5,890 张, val: 2,947 张, test: 2,951 张，正式清单见 [`data/manifests/cub_train_val_manifest_20261109.json`](data/manifests/cub_train_val_manifest_20261109.json)）、官方元数据校验、可重复且 support/query 无交集的 episode 计划。
 - ResNet-18 全局原型、平方欧氏/余弦/收缩马氏距离、简化匹配注意力、带上下文编码的 Matching Networks、DN4 式局部匹配和全局局部融合；可选 support 统计量标准化、温度与线性适配器。
 - episodic、监督特征学习和监督后 episodic 微调三种训练路径。仅用固定验证任务选最佳检查点；测试任务保存为 JSON，能在独立评估命令中复用。
 - NABirds 的层级类别和物种审核工具。它先生成待人工复核清单，只有明确确认不重叠的物种才能生成目标域测试清单。评估记录准确率、NLL、macro-F1、ECE、局部任务槽位混淆矩阵和可选错误样本。
@@ -17,6 +42,8 @@
 [CUB 范围进展汇总](reports/cub_progress_2026-10-23.md) 集中列出匹配方式、距离、随机/监督/SimCLR 初始化、适配范围和第一轮错误审计的具体结果与未完成项。它区分验证结果、已查看的第一轮测试结果及仍需人工核验的错误因素。
 
 [CUB 后续验证](reports/cub_followup_2026-10-23.md) 补齐可训练上下文 Matching Networks 的 1-shot/5-shot 三种子对照、监督最近类中心基线、较长训练预算及 8 张错误图像的人工观察。所有新增模型数字均为验证集结果；在当前配置下尚未看到相对全局余弦 ProtoNet 的稳定收益。
+
+[温度与组合方法验证](reports/cub_temperature_combination_2026-11-06.md) 补充可学习温度的 1-shot 对照，以及标准化、收缩马氏距离和可学习温度的 5-shot 组合对照。组合方案在新的 100 个验证 episode 复评中仍未优于余弦 ProtoNet；这些不是新的独立测试结果。
 
 ## 数据
 

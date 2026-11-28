@@ -1,0 +1,75 @@
+{
+  "scope": "CUB validation only; 5-way 5-shot; 30 paired episodes per seed; no new test use",
+  "baseline": "ImageNet supervised ResNet-18, adapter, cosine ProtoNet",
+  "combination": "same initialization and budget; support standardization, shrinkage-0.5 Mahalanobis, learnable scalar temperature",
+  "seeds": {
+    "44": {
+      "combination": {
+        "accuracy": 0.9133333333333334,
+        "nll": 1.5921510633034692,
+        "ece": 0.7097775305117426,
+        "plan_hash": "82e42a9a693fd55ec02349d65d134b91098b357e51bf7af48e66f6420c0c18a3",
+        "checkpoint_sha256": "0c3e89989f5b7a718d1126d3ce4a1bdc57891d408799ed5f7bc9e07817f1bb48",
+        "selected_temperature": 0.9971644845313171
+      },
+      "baseline": {
+        "accuracy": 0.9466666666666667,
+        "nll": 1.3512674213610476,
+        "ece": 0.6880408535711002,
+        "plan_hash": "82e42a9a693fd55ec02349d65d134b91098b357e51bf7af48e66f6420c0c18a3",
+        "checkpoint_sha256": "75fae96d7e6004274f3b74d1635bd9dbbeb5c6123d46e4d2d341036b7bc1f5b2"
+      }
+    },
+    "43": {
+      "baseline": {
+        "accuracy": 0.9200000000000002,
+        "nll": 1.2601192088476891,
+        "ece": 0.6444816271907097,
+        "plan_hash": "a85d2a2f9d37405378ec3a69c8d183a7c807dd14014255a92b839dd25566dbdd",
+        "checkpoint_sha256": "5bf8a054bcb0c729faeef8eb0dff4b2f5fc09945c8391b87e8342009594287f9"
+      },
+      "combination": {
+        "accuracy": 0.9333333333333333,
+        "nll": 1.5919399572241941,
+        "ece": 0.7297331508090349,
+        "plan_hash": "a85d2a2f9d37405378ec3a69c8d183a7c807dd14014255a92b839dd25566dbdd",
+        "checkpoint_sha256": "afa38cfedc479e901a220455d0c76960657435f92f8f7803cd73cf13c2b54f58",
+        "selected_temperature": 0.9970544332216092
+      }
+    },
+    "42": {
+      "combination": {
+        "accuracy": 0.8800000000000001,
+        "nll": 1.5932024420265436,
+        "ece": 0.6765711595082635,
+        "plan_hash": "6178e3f8582953856b040a23116110637806b03210ccf2c7dfce86925020f15e",
+        "checkpoint_sha256": "73258e2b96fc3c8cadcc03fe9ca74bd220d727182123ca10d4840adf9b04547a",
+        "selected_temperature": 0.9970861595667905
+      },
+      "baseline": {
+        "accuracy": 0.9066666666666666,
+        "nll": 1.2666310827619505,
+        "ece": 0.6228519086530115,
+        "plan_hash": "6178e3f8582953856b040a23116110637806b03210ccf2c7dfce86925020f15e",
+        "checkpoint_sha256": "c45153555330fab8395b453c0e3d55bb939a830eea7653ea3a8f89a668545ec2"
+      }
+    }
+  },
+  "mean": {
+    "baseline": {
+      "accuracy": 0.9244444444444445,
+      "nll": 1.2926725709902291,
+      "ece": 0.6517914631382739
+    },
+    "combination": {
+      "accuracy": 0.908888888888889,
+      "nll": 1.5924311541847356,
+      "ece": 0.7053606136096804
+    }
+  },
+  "paired_mean_delta_combination_minus_baseline": {
+    "accuracy": -0.015555555555555545,
+    "nll": 0.29975858319450643,
+    "ece": 0.053569150471406535
+  }
+}

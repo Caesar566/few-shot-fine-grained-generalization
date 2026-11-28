@@ -11,3 +11,9 @@
 `prepare_nabirds.py`：生成待人工审核的物种表，再从明确确认不重叠的类别构建目标域清单。详见 `docs/nabirds_protocol.md`。
 
 `import_nabirds.py`：把通过 Cornell 官方下载表单取得的 ZIP/TAR 压缩包安全解压到 `data/raw/nabirds/`，并校验元数据与索引图像；拒绝覆盖已有数据。
+
+## CUB 局部匹配与候选模型复核
+
+- [run_dn4_fusion_v1.py](run_dn4_fusion_v1.py) 运行冻结特征比较，[recheck_prior_dn4_val.py](recheck_prior_dn4_val.py) 复核早期短训检查点。
+- [run_dn4_diagnostics_v2.py](run_dn4_diagnostics_v2.py)、[run_dn4_improvement_v2.py](run_dn4_improvement_v2.py) 和 [run_dn4_unified_training_v2.py](run_dn4_unified_training_v2.py) 对应局部诊断、改进实验与统一训练。配置见 [configs](../configs/)。
+- [export_cub_candidate_errors.py](export_cub_candidate_errors.py) 复用统一训练检查点及 CUB 验证计划，输出配对错误记录和物种混淆计数。默认输出目录已存在时会拒绝覆盖，可用 `--output` 指定工程内的新目录。

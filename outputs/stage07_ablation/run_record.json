@@ -1,0 +1,17 @@
+{
+  "stage": "stage07_ablation",
+  "acceptance_status": "PASS",
+  "workspace_root": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization",
+  "git_branch": "codex/integrate-team-updates-20261121",
+  "git_head": "125076e4dd7ba1510ce836b7758d949205da7915",
+  "git_stash_preserved": "stash@{0}: On feature-yhc: pre-team-update-20261121-local-research",
+  "historical_best_pt_count": 149,
+  "stage07_checkpoint_files_count": 36,
+  "inventory_rows": 267,
+  "unit_tests_summary": "134 passed, 4 skipped, 0 failed in 22.24s",
+  "figures_count": 21,
+  "pushed_to_github": false,
+  "stage07_r1_audit_status": "PASS",
+  "significance_rows": 240,
+  "zero_p_value_count": 0
+}

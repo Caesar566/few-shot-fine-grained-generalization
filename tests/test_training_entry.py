@@ -48,6 +48,8 @@ def test_meta_baseline_checkpoint_can_be_evaluated_independently(tmp_path):
 
 def test_validation_only_training_does_not_read_test_images(tmp_path):
     data, splits = _tiny_cub(tmp_path)
+    # An absent test manifest makes any accidental hash read fail immediately.
+    (splits / "test_images.txt").unlink()
     for image in (data / "images" / "005.Bird_5").glob("*.jpg"):
         image.unlink()
     result = train([
@@ -58,6 +60,7 @@ def test_validation_only_training_does_not_read_test_images(tmp_path):
         "--image-size", "64", "--device", "cpu",
     ])
     assert result["status"] == "validation_only"
+    assert set(result["training_config"]["split_hashes"]) == {"train", "val"}
     assert "cub_novel_test" not in result
     assert not list((tmp_path / "outputs" / "episodes").glob("cub_test*"))
     validation = evaluate([
@@ -68,4 +71,6 @@ def test_validation_only_training_does_not_read_test_images(tmp_path):
     assert validation["status"] == "validation_only"
     assert "cub_validation" in validation and "cub_novel_test" not in validation
     assert validation["evaluation_protocol"]["split"] == "val"
+    assert validation["evaluation_protocol"]["episode_plan_hash"] == result["validation_plan_hash"]
+    assert "test_plan" not in validation and "test_episode_seed" not in validation["evaluation_protocol"]
     assert not list((tmp_path / "outputs" / "episodes").glob("cub_test*"))

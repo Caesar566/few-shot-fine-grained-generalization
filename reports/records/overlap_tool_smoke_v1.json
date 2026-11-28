@@ -1,0 +1,16 @@
+{
+  "reference_count": 1,
+  "cub_count": 1,
+  "max_dhash_distance": 4,
+  "exact_count": 1,
+  "visual_candidate_count": 0,
+  "limitations": "dHash candidates require visual review; no match does not prove absence of source overlap",
+  "matches": [
+    {
+      "reference": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\CUB_200_2011\\images\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0018_40195.jpg",
+      "cub": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\CUB_200_2011\\images\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0081_40339.jpg",
+      "kind": "exact_sha256",
+      "dhash_distance": 0
+    }
+  ]
+}

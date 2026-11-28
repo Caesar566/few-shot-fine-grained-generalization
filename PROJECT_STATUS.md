@@ -1,37 +1,26 @@
-# 工程文件与进度索引（2026-11-02）
+# 工程目录与进度（2026-11-13）
 
-## 文件分类
+## 目录导航
 
-| 位置 | 用途 | 当前状态 |
-| --- | --- | --- |
-| `data/raw/CUB_200_2011/` | CUB 原始图像与官方元数据 | 已有；不要改动 |
-| `data/splits/` | CUB 训练、验证、测试类别与图像清单 | 已生成并校验；NABirds 正式清单未生成 |
-| `data/cache/` | 预训练权重缓存 | 运行依赖；不是实验结果 |
-| `src/pattern_recognition_coursework/` | 数据读取、episode、模型、训练、评估及汇总实现 | 已实现 CUB 主流程和 NABirds 导入/评估接口 |
-| `scripts/` | 数据校验、NABirds 导入准备、CUB 消融和审计脚本 | 可重复运行的工具 |
-| `tests/` | 单元和流程测试 | 最近一次记录为 32 项通过（2026-10-23） |
-| `outputs/cub_study_v1/` | 第一轮 CUB 测试、检查点与 episode 计划 | 正式保留的首轮结果 |
-| `outputs/cub_*/` 其他目录 | 验证集消融、复评与检查点 | 探索性结果；不要混作独立测试 |
-| `reports/` | 叙述性实验报告 | 主要阅读入口见下方 |
-| `reports/records/` | JSON 实验汇总、审计和人工抽样 CSV | 保留机器可读原始记录 |
-| `docs/reference/` | 开题报告 PDF | 研究依据 |
-| `docs/nabirds_protocol.md` | NABirds 物种审核与评估协议 | 已准备；尚无原始图像和审核清单 |
-| `README.md`、`pyproject.toml`、`uv.lock` | 使用说明和环境依赖 | 工程入口 |
+| 位置 | 内容 |
+| --- | --- |
+| [src/](src/) | 数据读取、episode 采样、模型、训练与评估实现 |
+| [scripts/](scripts/README.md) | 实验运行、数据审计及逐图错误导出 |
+| [configs/](configs/) | 冻结特征比较、局部诊断、消融与统一训练配置 |
+| [tests/](tests/README.md) | 单元和流程测试 |
+| [data/](data/README.md) | 原始数据、划分清单、预训练权重缓存 |
+| [docs/](docs/README.md) | 开题报告、评估与 NABirds 物种审核协议 |
+| [reports/](reports/README.md) | 报告导航、研究记录及可随代码版本管理的汇总 |
+| [outputs/](outputs/README.md) | 本地检查点、episode 计划、运行日志与逐图明细，默认由 Git 忽略 |
 
-`configs/`、`notebooks/` 当前为空目录；`.venv/`、`.pytest_cache/`、`.pytest_tmp/` 属于本地环境或测试临时目录。当前工作区有大量未提交或未跟踪的文件，因此不能把 Git 状态理解为已发布版本。已将原始 PDF 与机器可读报告记录移入上述子目录；`outputs/` 中的实验记录包含原始绝对路径，保持原位以供复评。
+## 当前进度
 
-## 报告阅读顺序
+- CUB 的 train/val/test 分别为 100/50/50 类，图像数为 5,890/2,947/2,951。第一轮历史测试保留在 [CUB 第一轮实验](reports/cub_study_v1.md)。
+- CUB 验证阶段已有初始化、距离、适配范围、Matching Networks、Meta-Baseline、局部匹配与融合对照。统一训练覆盖 8 种模型、两种 shot 和三个种子，共 48 份检查点。详见 [统一训练档案](FINAL_EXPERIMENT_INDEX.md)。
+- 2026-11-13 复跑全局 ProtoNet 与范数门控融合的 12 份检查点，准确率均与保存记录一致。共导出 144 条错误记录，涉及 134 张图像。1-shot 融合纠正 13 次、新增 6 次错误，5-shot 分别为 4 次和 1 次。两组配对 95% 置信区间均包含零。详见 [错误分析](reports/cub_candidate_error_analysis_2026-11-13.md)。
 
-1. `docs/reference/A03_模式识别开题报告.pdf`：研究目标与任务来源。
-2. `reports/cub_study_v1.md`：第一轮 CUB 未见类别测试。
-3. `reports/cub_progress_2026-10-23.md`：匹配、距离、初始化和适配范围的验证比较。
-4. `reports/cub_followup_2026-10-23.md`：上下文匹配、监督基线、训练预算、错误抽样与重复图像审计。
-5. `reports/records/*.json`、`reports/records/*.csv`：机器可读的汇总和审计明细；模型检查点与 episode 计划在 `outputs/`。
+## 待完成
 
-## 目前做到哪一步
-
-- **完成：** CUB 图像与 100/50/50 类划分校验；5-way 1-shot/5-shot 的 ProtoNet 等方法实现；第一轮三种子 CUB 测试；验证集上的融合权重、距离、预训练来源、适配范围、完整上下文 Matching Networks、监督基线和长预算对照；精确重复图像审计。
-- **阶段结论：** 当前验证证据没有显示候选方法稳定超过全局余弦 ProtoNet。第一轮 CUB 测试已查看，后续在同一测试划分上选择和比较新方法只能标为探索性。
-- **未完成：** 系统化人工错误标注；外部预训练图像与 CUB 的重叠核查；新的独立评估协议；NABirds 官方图像、物种不重叠人工审核及跨数据集测试。跨数据集提高 5 个百分点的目标尚不能判断。
-
-下一步应先固定独立评估方案并处理数据审核，再决定是否针对明确假设继续训练。单纯增加现有模型轮次没有得到清晰收益。
+- 对候选模型的错误样本做人工归因，补充最近全局原型和局部描述子近邻证据。
+- 外部预训练图像重叠率仍缺少源图像核查。已有权重来源和核查边界见 [预训练审计](reports/cub_pretraining_audit_2026-11-05.md)。
+- CUB 历史测试已用于研究比较。新的独立确认需要满足 [独立评估协议](docs/independent_eval_protocol.md) 的数据条件。NABirds 测试当前排除。

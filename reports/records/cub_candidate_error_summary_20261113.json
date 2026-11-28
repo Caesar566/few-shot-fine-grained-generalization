@@ -1,0 +1,3356 @@
+{
+  "split": "cub_val_confirmation",
+  "manifest_sha256": "8f5b47df130fbec258dd39ed2452d29029768289b8b2b7ad910df6ac0a8e8e00",
+  "device": "cuda",
+  "runs": [
+    {
+      "shot": 1,
+      "seed": 42,
+      "model": "M1_global_cosine_protonet",
+      "accuracy": 0.7733333333333334,
+      "plan_sha256": "cab7998023f6e95532ec31ec0ae9fddf8b4654b9382127e10f1465b4b4dbc0c9",
+      "checkpoint_sha256": "2e370b3e953f4115a23318a6e2f4c846f25254beb7f610655b4c3dfee27f43ef"
+    },
+    {
+      "shot": 1,
+      "seed": 42,
+      "model": "M3c_fusion_support_norm_gate",
+      "accuracy": 0.8,
+      "plan_sha256": "cab7998023f6e95532ec31ec0ae9fddf8b4654b9382127e10f1465b4b4dbc0c9",
+      "checkpoint_sha256": "fa8d288bfac237d719be667aaf78f7c045cdd67b7e0eac7728d87a86cc6a4b0a"
+    },
+    {
+      "shot": 1,
+      "seed": 43,
+      "model": "M1_global_cosine_protonet",
+      "accuracy": 0.7933333333333334,
+      "plan_sha256": "d725c8c5fb644ce37829766bddc1352aab68e392b5ec0859d373ffd3a4837547",
+      "checkpoint_sha256": "94c08c61946e6c0020f3c84d85acd4226f1caf1d877f06f1f47327fe1781574b"
+    },
+    {
+      "shot": 1,
+      "seed": 43,
+      "model": "M3c_fusion_support_norm_gate",
+      "accuracy": 0.8200000000000002,
+      "plan_sha256": "d725c8c5fb644ce37829766bddc1352aab68e392b5ec0859d373ffd3a4837547",
+      "checkpoint_sha256": "6b373248d3159c81d6e0aa5a95a03c7b2ae80a08c298b1b0c9d00658755488c8"
+    },
+    {
+      "shot": 1,
+      "seed": 44,
+      "model": "M1_global_cosine_protonet",
+      "accuracy": 0.7933333333333334,
+      "plan_sha256": "7836d9348fd30356b34251d37147234eac7e7089995490d51b9ee9dea2b5cefa",
+      "checkpoint_sha256": "d3dd7b771c355cc750665e3ed931f43c10ff4195bd8998118d7d82f6cb48a165"
+    },
+    {
+      "shot": 1,
+      "seed": 44,
+      "model": "M3c_fusion_support_norm_gate",
+      "accuracy": 0.7866666666666668,
+      "plan_sha256": "7836d9348fd30356b34251d37147234eac7e7089995490d51b9ee9dea2b5cefa",
+      "checkpoint_sha256": "5d2b4236744d9e08bd81307212a09a09e85ecb7e7c2694cd871c193240e3778e"
+    },
+    {
+      "shot": 5,
+      "seed": 42,
+      "model": "M1_global_cosine_protonet",
+      "accuracy": 0.8733333333333334,
+      "plan_sha256": "f77ade06dfbfe22ac0cf398a5354bfa563e9479be82f57e9a09da993c2062ee7",
+      "checkpoint_sha256": "de916716535dc007167cbc990aeb26e6e2ee17e0c9c965e8d0940e99d74a1dcb"
+    },
+    {
+      "shot": 5,
+      "seed": 42,
+      "model": "M3c_fusion_support_norm_gate",
+      "accuracy": 0.8866666666666667,
+      "plan_sha256": "f77ade06dfbfe22ac0cf398a5354bfa563e9479be82f57e9a09da993c2062ee7",
+      "checkpoint_sha256": "fe850bfc36ca0c4532418513ac30b1f3e30dda527fb932b90f8abef78aa77488"
+    },
+    {
+      "shot": 5,
+      "seed": 43,
+      "model": "M1_global_cosine_protonet",
+      "accuracy": 0.9066666666666667,
+      "plan_sha256": "7d59bf530246610f13a9891d3980f6ad53e56367c41273cf27fa6ea91f598630",
+      "checkpoint_sha256": "9c18128fef20aecbbcb8d7b44978ee2629b313763b32506fbc3729a94636d938"
+    },
+    {
+      "shot": 5,
+      "seed": 43,
+      "model": "M3c_fusion_support_norm_gate",
+      "accuracy": 0.92,
+      "plan_sha256": "7d59bf530246610f13a9891d3980f6ad53e56367c41273cf27fa6ea91f598630",
+      "checkpoint_sha256": "e353dbcd184357dffe30e0b1ab3928e42998c15c01278f0c132d88ec37abe7b7"
+    },
+    {
+      "shot": 5,
+      "seed": 44,
+      "model": "M1_global_cosine_protonet",
+      "accuracy": 0.9466666666666668,
+      "plan_sha256": "bc28e5ff501b453b0fc29af15d5d4490cecf95bf2dce9bed8918a11803fb07ee",
+      "checkpoint_sha256": "4d89a0b20d8c9c00b1c068521660ce7317a30fc038c6bea2806347b048567cfd"
+    },
+    {
+      "shot": 5,
+      "seed": 44,
+      "model": "M3c_fusion_support_norm_gate",
+      "accuracy": 0.9400000000000001,
+      "plan_sha256": "bc28e5ff501b453b0fc29af15d5d4490cecf95bf2dce9bed8918a11803fb07ee",
+      "checkpoint_sha256": "461da45d5def5ccad496d6b5ce618b3e82bec4a30506d74b5b39474cfe631b65"
+    }
+  ],
+  "paired": [
+    {
+      "shot": 1,
+      "seed": 42,
+      "counts": {
+        "both_correct": 114,
+        "both_wrong": 28,
+        "fusion_introduced": 2,
+        "fusion_corrected": 6
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 43,
+      "counts": {
+        "both_wrong": 25,
+        "both_correct": 117,
+        "fusion_introduced": 2,
+        "fusion_corrected": 6
+      }
+    },
+    {
+      "shot": 1,
+      "seed": 44,
+      "counts": {
+        "both_correct": 117,
+        "both_wrong": 30,
+        "fusion_introduced": 2,
+        "fusion_corrected": 1
+      }
+    },
+    {
+      "shot": 5,
+      "seed": 42,
+      "counts": {
+        "both_correct": 131,
+        "both_wrong": 17,
+        "fusion_corrected": 2
+      }
+    },
+    {
+      "shot": 5,
+      "seed": 43,
+      "counts": {
+        "both_correct": 136,
+        "both_wrong": 12,
+        "fusion_corrected": 2
+      }
+    },
+    {
+      "shot": 5,
+      "seed": 44,
+      "counts": {
+        "both_correct": 141,
+        "both_wrong": 8,
+        "fusion_introduced": 1
+      }
+    }
+  ],
+  "species_confusion": [
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "005.Crested_Auklet",
+      "predicted": "005.Crested_Auklet",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "010.Red_winged_Blackbird",
+      "predicted": "010.Red_winged_Blackbird",
+      "count": 3
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "018.Spotted_Catbird",
+      "predicted": "018.Spotted_Catbird",
+      "count": 9
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "018.Spotted_Catbird",
+      "predicted": "022.Chuck_will_Widow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "018.Spotted_Catbird",
+      "predicted": "158.Bay_breasted_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "021.Eastern_Towhee",
+      "predicted": "021.Eastern_Towhee",
+      "count": 3
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "021.Eastern_Towhee",
+      "predicted": "049.Boat_tailed_Grackle",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "021.Eastern_Towhee",
+      "predicted": "091.Mockingbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "021.Eastern_Towhee",
+      "predicted": "175.Pine_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "022.Chuck_will_Widow",
+      "predicted": "022.Chuck_will_Widow",
+      "count": 11
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "022.Chuck_will_Widow",
+      "predicted": "075.Green_Jay",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "026.Bronzed_Cowbird",
+      "predicted": "026.Bronzed_Cowbird",
+      "count": 5
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "030.Fish_Crow",
+      "predicted": "026.Bronzed_Cowbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "030.Fish_Crow",
+      "predicted": "030.Fish_Crow",
+      "count": 9
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "030.Fish_Crow",
+      "predicted": "093.Clark_Nutcracker",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "030.Fish_Crow",
+      "predicted": "142.Black_Tern",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "032.Mangrove_Cuckoo",
+      "predicted": "021.Eastern_Towhee",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "032.Mangrove_Cuckoo",
+      "predicted": "032.Mangrove_Cuckoo",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "035.Purple_Finch",
+      "predicted": "035.Purple_Finch",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "035.Purple_Finch",
+      "predicted": "054.Blue_Grosbeak",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "035.Purple_Finch",
+      "predicted": "139.Scarlet_Tanager",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "042.Vermilion_Flycatcher",
+      "predicted": "042.Vermilion_Flycatcher",
+      "count": 9
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "042.Vermilion_Flycatcher",
+      "predicted": "100.Brown_Pelican",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "049.Boat_tailed_Grackle",
+      "predicted": "049.Boat_tailed_Grackle",
+      "count": 5
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "049.Boat_tailed_Grackle",
+      "predicted": "093.Clark_Nutcracker",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "049.Boat_tailed_Grackle",
+      "predicted": "099.Ovenbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "050.Eared_Grebe",
+      "predicted": "050.Eared_Grebe",
+      "count": 5
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "054.Blue_Grosbeak",
+      "predicted": "035.Purple_Finch",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "054.Blue_Grosbeak",
+      "predicted": "054.Blue_Grosbeak",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "059.California_Gull",
+      "predicted": "059.California_Gull",
+      "count": 9
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "059.California_Gull",
+      "predicted": "142.Black_Tern",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "069.Rufous_Hummingbird",
+      "predicted": "021.Eastern_Towhee",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "069.Rufous_Hummingbird",
+      "predicted": "069.Rufous_Hummingbird",
+      "count": 7
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "069.Rufous_Hummingbird",
+      "predicted": "082.Ringed_Kingfisher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "075.Green_Jay",
+      "predicted": "075.Green_Jay",
+      "count": 12
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "075.Green_Jay",
+      "predicted": "165.Chestnut_sided_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "076.Dark_eyed_Junco",
+      "predicted": "035.Purple_Finch",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "076.Dark_eyed_Junco",
+      "predicted": "076.Dark_eyed_Junco",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "078.Gray_Kingbird",
+      "predicted": "078.Gray_Kingbird",
+      "count": 4
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "078.Gray_Kingbird",
+      "predicted": "132.White_crowned_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "082.Ringed_Kingfisher",
+      "predicted": "030.Fish_Crow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "082.Ringed_Kingfisher",
+      "predicted": "082.Ringed_Kingfisher",
+      "count": 7
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "083.White_breasted_Kingfisher",
+      "predicted": "018.Spotted_Catbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "083.White_breasted_Kingfisher",
+      "predicted": "083.White_breasted_Kingfisher",
+      "count": 10
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "090.Red_breasted_Merganser",
+      "predicted": "090.Red_breasted_Merganser",
+      "count": 7
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "091.Mockingbird",
+      "predicted": "091.Mockingbird",
+      "count": 5
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "091.Mockingbird",
+      "predicted": "099.Ovenbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "091.Mockingbird",
+      "predicted": "133.White_throated_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "091.Mockingbird",
+      "predicted": "170.Mourning_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "091.Mockingbird",
+      "predicted": "184.Louisiana_Waterthrush",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "091.Mockingbird",
+      "predicted": "200.Common_Yellowthroat",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "093.Clark_Nutcracker",
+      "predicted": "030.Fish_Crow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "093.Clark_Nutcracker",
+      "predicted": "093.Clark_Nutcracker",
+      "count": 9
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "093.Clark_Nutcracker",
+      "predicted": "150.Sage_Thrasher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "094.White_breasted_Nuthatch",
+      "predicted": "094.White_breasted_Nuthatch",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "042.Vermilion_Flycatcher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "095.Baltimore_Oriole",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "139.Scarlet_Tanager",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "165.Chestnut_sided_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "170.Mourning_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "175.Pine_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "200.Common_Yellowthroat",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "097.Orchard_Oriole",
+      "predicted": "042.Vermilion_Flycatcher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "097.Orchard_Oriole",
+      "predicted": "097.Orchard_Oriole",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "099.Ovenbird",
+      "predicted": "099.Ovenbird",
+      "count": 10
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "099.Ovenbird",
+      "predicted": "121.Grasshopper_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "099.Ovenbird",
+      "predicted": "125.Lincoln_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "099.Ovenbird",
+      "predicted": "148.Green_tailed_Towhee",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "099.Ovenbird",
+      "predicted": "165.Chestnut_sided_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "099.Ovenbird",
+      "predicted": "179.Tennessee_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "100.Brown_Pelican",
+      "predicted": "100.Brown_Pelican",
+      "count": 13
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "117.Clay_colored_Sparrow",
+      "predicted": "021.Eastern_Towhee",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "117.Clay_colored_Sparrow",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "117.Clay_colored_Sparrow",
+      "predicted": "153.Philadelphia_Vireo",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "117.Clay_colored_Sparrow",
+      "predicted": "181.Worm_eating_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "120.Fox_Sparrow",
+      "predicted": "120.Fox_Sparrow",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "121.Grasshopper_Sparrow",
+      "predicted": "121.Grasshopper_Sparrow",
+      "count": 5
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "121.Grasshopper_Sparrow",
+      "predicted": "125.Lincoln_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "121.Grasshopper_Sparrow",
+      "predicted": "133.White_throated_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "125.Lincoln_Sparrow",
+      "predicted": "125.Lincoln_Sparrow",
+      "count": 11
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "125.Lincoln_Sparrow",
+      "predicted": "148.Green_tailed_Towhee",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "125.Lincoln_Sparrow",
+      "predicted": "150.Sage_Thrasher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "099.Ovenbird",
+      "count": 2
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "125.Lincoln_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "128.Seaside_Sparrow",
+      "count": 5
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "021.Eastern_Towhee",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "035.Purple_Finch",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "132.White_crowned_Sparrow",
+      "count": 2
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "150.Sage_Thrasher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "165.Chestnut_sided_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "133.White_throated_Sparrow",
+      "predicted": "091.Mockingbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "133.White_throated_Sparrow",
+      "predicted": "120.Fox_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "133.White_throated_Sparrow",
+      "predicted": "121.Grasshopper_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "133.White_throated_Sparrow",
+      "predicted": "133.White_throated_Sparrow",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "135.Bank_Swallow",
+      "predicted": "032.Mangrove_Cuckoo",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "135.Bank_Swallow",
+      "predicted": "135.Bank_Swallow",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "135.Bank_Swallow",
+      "predicted": "142.Black_Tern",
+      "count": 2
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "139.Scarlet_Tanager",
+      "predicted": "042.Vermilion_Flycatcher",
+      "count": 3
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "139.Scarlet_Tanager",
+      "predicted": "139.Scarlet_Tanager",
+      "count": 9
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "142.Black_Tern",
+      "predicted": "078.Gray_Kingbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "142.Black_Tern",
+      "predicted": "142.Black_Tern",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "042.Vermilion_Flycatcher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "091.Mockingbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "099.Ovenbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "142.Black_Tern",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "148.Green_tailed_Towhee",
+      "count": 4
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "181.Worm_eating_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "184.Louisiana_Waterthrush",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "150.Sage_Thrasher",
+      "predicted": "018.Spotted_Catbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "150.Sage_Thrasher",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "150.Sage_Thrasher",
+      "predicted": "132.White_crowned_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "150.Sage_Thrasher",
+      "predicted": "150.Sage_Thrasher",
+      "count": 7
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "153.Philadelphia_Vireo",
+      "predicted": "133.White_throated_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "153.Philadelphia_Vireo",
+      "predicted": "153.Philadelphia_Vireo",
+      "count": 7
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "153.Philadelphia_Vireo",
+      "predicted": "200.Common_Yellowthroat",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "158.Bay_breasted_Warbler",
+      "predicted": "158.Bay_breasted_Warbler",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "022.Chuck_will_Widow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "035.Purple_Finch",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "054.Blue_Grosbeak",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "075.Green_Jay",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "165.Chestnut_sided_Warbler",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "199.Winter_Wren",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "170.Mourning_Warbler",
+      "predicted": "095.Baltimore_Oriole",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "170.Mourning_Warbler",
+      "predicted": "170.Mourning_Warbler",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "175.Pine_Warbler",
+      "predicted": "099.Ovenbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "175.Pine_Warbler",
+      "predicted": "175.Pine_Warbler",
+      "count": 9
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "179.Tennessee_Warbler",
+      "predicted": "099.Ovenbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "179.Tennessee_Warbler",
+      "predicted": "179.Tennessee_Warbler",
+      "count": 4
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "181.Worm_eating_Warbler",
+      "predicted": "018.Spotted_Catbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "181.Worm_eating_Warbler",
+      "predicted": "075.Green_Jay",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "181.Worm_eating_Warbler",
+      "predicted": "139.Scarlet_Tanager",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "181.Worm_eating_Warbler",
+      "predicted": "181.Worm_eating_Warbler",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "184.Louisiana_Waterthrush",
+      "predicted": "128.Seaside_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "184.Louisiana_Waterthrush",
+      "predicted": "184.Louisiana_Waterthrush",
+      "count": 9
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "199.Winter_Wren",
+      "predicted": "022.Chuck_will_Widow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "199.Winter_Wren",
+      "predicted": "125.Lincoln_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "199.Winter_Wren",
+      "predicted": "199.Winter_Wren",
+      "count": 4
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "200.Common_Yellowthroat",
+      "predicted": "153.Philadelphia_Vireo",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M1_global_cosine_protonet",
+      "truth": "200.Common_Yellowthroat",
+      "predicted": "200.Common_Yellowthroat",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "005.Crested_Auklet",
+      "predicted": "005.Crested_Auklet",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "010.Red_winged_Blackbird",
+      "predicted": "010.Red_winged_Blackbird",
+      "count": 3
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "018.Spotted_Catbird",
+      "predicted": "018.Spotted_Catbird",
+      "count": 10
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "018.Spotted_Catbird",
+      "predicted": "022.Chuck_will_Widow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "021.Eastern_Towhee",
+      "predicted": "021.Eastern_Towhee",
+      "count": 3
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "021.Eastern_Towhee",
+      "predicted": "049.Boat_tailed_Grackle",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "021.Eastern_Towhee",
+      "predicted": "091.Mockingbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "021.Eastern_Towhee",
+      "predicted": "175.Pine_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "022.Chuck_will_Widow",
+      "predicted": "022.Chuck_will_Widow",
+      "count": 12
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "026.Bronzed_Cowbird",
+      "predicted": "026.Bronzed_Cowbird",
+      "count": 5
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "030.Fish_Crow",
+      "predicted": "030.Fish_Crow",
+      "count": 10
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "030.Fish_Crow",
+      "predicted": "093.Clark_Nutcracker",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "030.Fish_Crow",
+      "predicted": "142.Black_Tern",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "032.Mangrove_Cuckoo",
+      "predicted": "021.Eastern_Towhee",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "032.Mangrove_Cuckoo",
+      "predicted": "032.Mangrove_Cuckoo",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "035.Purple_Finch",
+      "predicted": "035.Purple_Finch",
+      "count": 7
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "035.Purple_Finch",
+      "predicted": "054.Blue_Grosbeak",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "042.Vermilion_Flycatcher",
+      "predicted": "042.Vermilion_Flycatcher",
+      "count": 9
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "042.Vermilion_Flycatcher",
+      "predicted": "100.Brown_Pelican",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "049.Boat_tailed_Grackle",
+      "predicted": "049.Boat_tailed_Grackle",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "049.Boat_tailed_Grackle",
+      "predicted": "099.Ovenbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "050.Eared_Grebe",
+      "predicted": "050.Eared_Grebe",
+      "count": 5
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "054.Blue_Grosbeak",
+      "predicted": "035.Purple_Finch",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "054.Blue_Grosbeak",
+      "predicted": "054.Blue_Grosbeak",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "059.California_Gull",
+      "predicted": "059.California_Gull",
+      "count": 9
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "059.California_Gull",
+      "predicted": "142.Black_Tern",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "069.Rufous_Hummingbird",
+      "predicted": "021.Eastern_Towhee",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "069.Rufous_Hummingbird",
+      "predicted": "069.Rufous_Hummingbird",
+      "count": 7
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "069.Rufous_Hummingbird",
+      "predicted": "082.Ringed_Kingfisher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "075.Green_Jay",
+      "predicted": "075.Green_Jay",
+      "count": 12
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "075.Green_Jay",
+      "predicted": "165.Chestnut_sided_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "076.Dark_eyed_Junco",
+      "predicted": "035.Purple_Finch",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "076.Dark_eyed_Junco",
+      "predicted": "076.Dark_eyed_Junco",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "078.Gray_Kingbird",
+      "predicted": "078.Gray_Kingbird",
+      "count": 4
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "078.Gray_Kingbird",
+      "predicted": "132.White_crowned_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "082.Ringed_Kingfisher",
+      "predicted": "030.Fish_Crow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "082.Ringed_Kingfisher",
+      "predicted": "082.Ringed_Kingfisher",
+      "count": 7
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "083.White_breasted_Kingfisher",
+      "predicted": "018.Spotted_Catbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "083.White_breasted_Kingfisher",
+      "predicted": "083.White_breasted_Kingfisher",
+      "count": 10
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "090.Red_breasted_Merganser",
+      "predicted": "090.Red_breasted_Merganser",
+      "count": 7
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "091.Mockingbird",
+      "predicted": "091.Mockingbird",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "091.Mockingbird",
+      "predicted": "099.Ovenbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "091.Mockingbird",
+      "predicted": "132.White_crowned_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "091.Mockingbird",
+      "predicted": "133.White_throated_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "091.Mockingbird",
+      "predicted": "184.Louisiana_Waterthrush",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "093.Clark_Nutcracker",
+      "predicted": "030.Fish_Crow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "093.Clark_Nutcracker",
+      "predicted": "032.Mangrove_Cuckoo",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "093.Clark_Nutcracker",
+      "predicted": "093.Clark_Nutcracker",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "093.Clark_Nutcracker",
+      "predicted": "150.Sage_Thrasher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "094.White_breasted_Nuthatch",
+      "predicted": "094.White_breasted_Nuthatch",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "042.Vermilion_Flycatcher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "095.Baltimore_Oriole",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "139.Scarlet_Tanager",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "165.Chestnut_sided_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "170.Mourning_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "175.Pine_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "200.Common_Yellowthroat",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "097.Orchard_Oriole",
+      "predicted": "042.Vermilion_Flycatcher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "097.Orchard_Oriole",
+      "predicted": "097.Orchard_Oriole",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "099.Ovenbird",
+      "predicted": "099.Ovenbird",
+      "count": 10
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "099.Ovenbird",
+      "predicted": "121.Grasshopper_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "099.Ovenbird",
+      "predicted": "125.Lincoln_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "099.Ovenbird",
+      "predicted": "148.Green_tailed_Towhee",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "099.Ovenbird",
+      "predicted": "165.Chestnut_sided_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "099.Ovenbird",
+      "predicted": "179.Tennessee_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "100.Brown_Pelican",
+      "predicted": "100.Brown_Pelican",
+      "count": 13
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "117.Clay_colored_Sparrow",
+      "predicted": "093.Clark_Nutcracker",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "117.Clay_colored_Sparrow",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 7
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "117.Clay_colored_Sparrow",
+      "predicted": "181.Worm_eating_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "120.Fox_Sparrow",
+      "predicted": "120.Fox_Sparrow",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "121.Grasshopper_Sparrow",
+      "predicted": "121.Grasshopper_Sparrow",
+      "count": 4
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "121.Grasshopper_Sparrow",
+      "predicted": "125.Lincoln_Sparrow",
+      "count": 2
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "121.Grasshopper_Sparrow",
+      "predicted": "133.White_throated_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "125.Lincoln_Sparrow",
+      "predicted": "125.Lincoln_Sparrow",
+      "count": 12
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "125.Lincoln_Sparrow",
+      "predicted": "150.Sage_Thrasher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "099.Ovenbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "128.Seaside_Sparrow",
+      "count": 5
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "148.Green_tailed_Towhee",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "181.Worm_eating_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "021.Eastern_Towhee",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "035.Purple_Finch",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "132.White_crowned_Sparrow",
+      "count": 2
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "150.Sage_Thrasher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "165.Chestnut_sided_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "133.White_throated_Sparrow",
+      "predicted": "091.Mockingbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "133.White_throated_Sparrow",
+      "predicted": "120.Fox_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "133.White_throated_Sparrow",
+      "predicted": "121.Grasshopper_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "133.White_throated_Sparrow",
+      "predicted": "133.White_throated_Sparrow",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "135.Bank_Swallow",
+      "predicted": "032.Mangrove_Cuckoo",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "135.Bank_Swallow",
+      "predicted": "135.Bank_Swallow",
+      "count": 7
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "135.Bank_Swallow",
+      "predicted": "142.Black_Tern",
+      "count": 2
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "135.Bank_Swallow",
+      "predicted": "150.Sage_Thrasher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "139.Scarlet_Tanager",
+      "predicted": "042.Vermilion_Flycatcher",
+      "count": 3
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "139.Scarlet_Tanager",
+      "predicted": "139.Scarlet_Tanager",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "139.Scarlet_Tanager",
+      "predicted": "179.Tennessee_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "142.Black_Tern",
+      "predicted": "078.Gray_Kingbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "142.Black_Tern",
+      "predicted": "142.Black_Tern",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "042.Vermilion_Flycatcher",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "091.Mockingbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "099.Ovenbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "142.Black_Tern",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "148.Green_tailed_Towhee",
+      "count": 4
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "181.Worm_eating_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "184.Louisiana_Waterthrush",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "150.Sage_Thrasher",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "150.Sage_Thrasher",
+      "predicted": "132.White_crowned_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "150.Sage_Thrasher",
+      "predicted": "150.Sage_Thrasher",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "153.Philadelphia_Vireo",
+      "predicted": "133.White_throated_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "153.Philadelphia_Vireo",
+      "predicted": "153.Philadelphia_Vireo",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "158.Bay_breasted_Warbler",
+      "predicted": "158.Bay_breasted_Warbler",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "022.Chuck_will_Widow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "054.Blue_Grosbeak",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "075.Green_Jay",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "165.Chestnut_sided_Warbler",
+      "count": 7
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "199.Winter_Wren",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "170.Mourning_Warbler",
+      "predicted": "018.Spotted_Catbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "170.Mourning_Warbler",
+      "predicted": "170.Mourning_Warbler",
+      "count": 8
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "175.Pine_Warbler",
+      "predicted": "175.Pine_Warbler",
+      "count": 10
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "179.Tennessee_Warbler",
+      "predicted": "099.Ovenbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "179.Tennessee_Warbler",
+      "predicted": "179.Tennessee_Warbler",
+      "count": 4
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "181.Worm_eating_Warbler",
+      "predicted": "018.Spotted_Catbird",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "181.Worm_eating_Warbler",
+      "predicted": "075.Green_Jay",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "181.Worm_eating_Warbler",
+      "predicted": "139.Scarlet_Tanager",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "181.Worm_eating_Warbler",
+      "predicted": "181.Worm_eating_Warbler",
+      "count": 6
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "184.Louisiana_Waterthrush",
+      "predicted": "128.Seaside_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "184.Louisiana_Waterthrush",
+      "predicted": "184.Louisiana_Waterthrush",
+      "count": 9
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "199.Winter_Wren",
+      "predicted": "022.Chuck_will_Widow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "199.Winter_Wren",
+      "predicted": "120.Fox_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "199.Winter_Wren",
+      "predicted": "125.Lincoln_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "199.Winter_Wren",
+      "predicted": "199.Winter_Wren",
+      "count": 3
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "200.Common_Yellowthroat",
+      "predicted": "153.Philadelphia_Vireo",
+      "count": 1
+    },
+    {
+      "shot": 1,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "200.Common_Yellowthroat",
+      "predicted": "200.Common_Yellowthroat",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "005.Crested_Auklet",
+      "predicted": "005.Crested_Auklet",
+      "count": 10
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "010.Red_winged_Blackbird",
+      "predicted": "010.Red_winged_Blackbird",
+      "count": 15
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "010.Red_winged_Blackbird",
+      "predicted": "093.Clark_Nutcracker",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "018.Spotted_Catbird",
+      "predicted": "018.Spotted_Catbird",
+      "count": 12
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "021.Eastern_Towhee",
+      "predicted": "021.Eastern_Towhee",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "022.Chuck_will_Widow",
+      "predicted": "022.Chuck_will_Widow",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "026.Bronzed_Cowbird",
+      "predicted": "010.Red_winged_Blackbird",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "026.Bronzed_Cowbird",
+      "predicted": "026.Bronzed_Cowbird",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "026.Bronzed_Cowbird",
+      "predicted": "091.Mockingbird",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "030.Fish_Crow",
+      "predicted": "030.Fish_Crow",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "030.Fish_Crow",
+      "predicted": "142.Black_Tern",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "032.Mangrove_Cuckoo",
+      "predicted": "032.Mangrove_Cuckoo",
+      "count": 5
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "032.Mangrove_Cuckoo",
+      "predicted": "153.Philadelphia_Vireo",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "032.Mangrove_Cuckoo",
+      "predicted": "179.Tennessee_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "035.Purple_Finch",
+      "predicted": "035.Purple_Finch",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "042.Vermilion_Flycatcher",
+      "predicted": "042.Vermilion_Flycatcher",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "042.Vermilion_Flycatcher",
+      "predicted": "139.Scarlet_Tanager",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "049.Boat_tailed_Grackle",
+      "predicted": "026.Bronzed_Cowbird",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "049.Boat_tailed_Grackle",
+      "predicted": "032.Mangrove_Cuckoo",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "049.Boat_tailed_Grackle",
+      "predicted": "049.Boat_tailed_Grackle",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "049.Boat_tailed_Grackle",
+      "predicted": "148.Green_tailed_Towhee",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "050.Eared_Grebe",
+      "predicted": "050.Eared_Grebe",
+      "count": 11
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "054.Blue_Grosbeak",
+      "predicted": "054.Blue_Grosbeak",
+      "count": 11
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "059.California_Gull",
+      "predicted": "059.California_Gull",
+      "count": 10
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "069.Rufous_Hummingbird",
+      "predicted": "069.Rufous_Hummingbird",
+      "count": 13
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "075.Green_Jay",
+      "predicted": "075.Green_Jay",
+      "count": 11
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "075.Green_Jay",
+      "predicted": "083.White_breasted_Kingfisher",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "076.Dark_eyed_Junco",
+      "predicted": "076.Dark_eyed_Junco",
+      "count": 11
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "078.Gray_Kingbird",
+      "predicted": "069.Rufous_Hummingbird",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "078.Gray_Kingbird",
+      "predicted": "078.Gray_Kingbird",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "078.Gray_Kingbird",
+      "predicted": "132.White_crowned_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "082.Ringed_Kingfisher",
+      "predicted": "082.Ringed_Kingfisher",
+      "count": 9
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "082.Ringed_Kingfisher",
+      "predicted": "094.White_breasted_Nuthatch",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "083.White_breasted_Kingfisher",
+      "predicted": "083.White_breasted_Kingfisher",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "090.Red_breasted_Merganser",
+      "predicted": "050.Eared_Grebe",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "090.Red_breasted_Merganser",
+      "predicted": "090.Red_breasted_Merganser",
+      "count": 2
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "091.Mockingbird",
+      "predicted": "078.Gray_Kingbird",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "091.Mockingbird",
+      "predicted": "091.Mockingbird",
+      "count": 5
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "091.Mockingbird",
+      "predicted": "142.Black_Tern",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "093.Clark_Nutcracker",
+      "predicted": "093.Clark_Nutcracker",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "094.White_breasted_Nuthatch",
+      "predicted": "094.White_breasted_Nuthatch",
+      "count": 9
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "094.White_breasted_Nuthatch",
+      "predicted": "135.Bank_Swallow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "095.Baltimore_Oriole",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "097.Orchard_Oriole",
+      "predicted": "097.Orchard_Oriole",
+      "count": 10
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "099.Ovenbird",
+      "predicted": "099.Ovenbird",
+      "count": 5
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "099.Ovenbird",
+      "predicted": "120.Fox_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "099.Ovenbird",
+      "predicted": "132.White_crowned_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "100.Brown_Pelican",
+      "predicted": "100.Brown_Pelican",
+      "count": 11
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "117.Clay_colored_Sparrow",
+      "predicted": "099.Ovenbird",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "117.Clay_colored_Sparrow",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "120.Fox_Sparrow",
+      "predicted": "120.Fox_Sparrow",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "120.Fox_Sparrow",
+      "predicted": "128.Seaside_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "120.Fox_Sparrow",
+      "predicted": "150.Sage_Thrasher",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "121.Grasshopper_Sparrow",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "121.Grasshopper_Sparrow",
+      "predicted": "121.Grasshopper_Sparrow",
+      "count": 9
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "125.Lincoln_Sparrow",
+      "predicted": "125.Lincoln_Sparrow",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "091.Mockingbird",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "120.Fox_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "125.Lincoln_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "128.Seaside_Sparrow",
+      "count": 9
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "199.Winter_Wren",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "128.Seaside_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "132.White_crowned_Sparrow",
+      "count": 10
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "150.Sage_Thrasher",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "133.White_throated_Sparrow",
+      "predicted": "133.White_throated_Sparrow",
+      "count": 5
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "135.Bank_Swallow",
+      "predicted": "076.Dark_eyed_Junco",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "135.Bank_Swallow",
+      "predicted": "135.Bank_Swallow",
+      "count": 11
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "135.Bank_Swallow",
+      "predicted": "199.Winter_Wren",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "139.Scarlet_Tanager",
+      "predicted": "139.Scarlet_Tanager",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "142.Black_Tern",
+      "predicted": "142.Black_Tern",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "148.Green_tailed_Towhee",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "150.Sage_Thrasher",
+      "predicted": "150.Sage_Thrasher",
+      "count": 9
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "153.Philadelphia_Vireo",
+      "predicted": "153.Philadelphia_Vireo",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "153.Philadelphia_Vireo",
+      "predicted": "200.Common_Yellowthroat",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "158.Bay_breasted_Warbler",
+      "predicted": "153.Philadelphia_Vireo",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "158.Bay_breasted_Warbler",
+      "predicted": "158.Bay_breasted_Warbler",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "158.Bay_breasted_Warbler",
+      "predicted": "175.Pine_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "158.Bay_breasted_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "165.Chestnut_sided_Warbler",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "170.Mourning_Warbler",
+      "predicted": "170.Mourning_Warbler",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "175.Pine_Warbler",
+      "predicted": "175.Pine_Warbler",
+      "count": 10
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "175.Pine_Warbler",
+      "predicted": "199.Winter_Wren",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "179.Tennessee_Warbler",
+      "predicted": "021.Eastern_Towhee",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "179.Tennessee_Warbler",
+      "predicted": "032.Mangrove_Cuckoo",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "179.Tennessee_Warbler",
+      "predicted": "179.Tennessee_Warbler",
+      "count": 5
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "181.Worm_eating_Warbler",
+      "predicted": "181.Worm_eating_Warbler",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "184.Louisiana_Waterthrush",
+      "predicted": "184.Louisiana_Waterthrush",
+      "count": 5
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "199.Winter_Wren",
+      "predicted": "133.White_throated_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "199.Winter_Wren",
+      "predicted": "150.Sage_Thrasher",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "199.Winter_Wren",
+      "predicted": "199.Winter_Wren",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M1_global_cosine_protonet",
+      "truth": "200.Common_Yellowthroat",
+      "predicted": "200.Common_Yellowthroat",
+      "count": 11
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "005.Crested_Auklet",
+      "predicted": "005.Crested_Auklet",
+      "count": 10
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "010.Red_winged_Blackbird",
+      "predicted": "010.Red_winged_Blackbird",
+      "count": 15
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "010.Red_winged_Blackbird",
+      "predicted": "093.Clark_Nutcracker",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "018.Spotted_Catbird",
+      "predicted": "018.Spotted_Catbird",
+      "count": 12
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "021.Eastern_Towhee",
+      "predicted": "021.Eastern_Towhee",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "022.Chuck_will_Widow",
+      "predicted": "022.Chuck_will_Widow",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "026.Bronzed_Cowbird",
+      "predicted": "010.Red_winged_Blackbird",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "026.Bronzed_Cowbird",
+      "predicted": "026.Bronzed_Cowbird",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "026.Bronzed_Cowbird",
+      "predicted": "091.Mockingbird",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "030.Fish_Crow",
+      "predicted": "030.Fish_Crow",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "030.Fish_Crow",
+      "predicted": "142.Black_Tern",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "032.Mangrove_Cuckoo",
+      "predicted": "032.Mangrove_Cuckoo",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "032.Mangrove_Cuckoo",
+      "predicted": "153.Philadelphia_Vireo",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "035.Purple_Finch",
+      "predicted": "035.Purple_Finch",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "042.Vermilion_Flycatcher",
+      "predicted": "035.Purple_Finch",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "042.Vermilion_Flycatcher",
+      "predicted": "042.Vermilion_Flycatcher",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "042.Vermilion_Flycatcher",
+      "predicted": "139.Scarlet_Tanager",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "049.Boat_tailed_Grackle",
+      "predicted": "026.Bronzed_Cowbird",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "049.Boat_tailed_Grackle",
+      "predicted": "032.Mangrove_Cuckoo",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "049.Boat_tailed_Grackle",
+      "predicted": "049.Boat_tailed_Grackle",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "049.Boat_tailed_Grackle",
+      "predicted": "170.Mourning_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "050.Eared_Grebe",
+      "predicted": "050.Eared_Grebe",
+      "count": 11
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "054.Blue_Grosbeak",
+      "predicted": "054.Blue_Grosbeak",
+      "count": 11
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "059.California_Gull",
+      "predicted": "059.California_Gull",
+      "count": 10
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "069.Rufous_Hummingbird",
+      "predicted": "069.Rufous_Hummingbird",
+      "count": 13
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "075.Green_Jay",
+      "predicted": "075.Green_Jay",
+      "count": 11
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "075.Green_Jay",
+      "predicted": "083.White_breasted_Kingfisher",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "076.Dark_eyed_Junco",
+      "predicted": "076.Dark_eyed_Junco",
+      "count": 11
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "078.Gray_Kingbird",
+      "predicted": "078.Gray_Kingbird",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "078.Gray_Kingbird",
+      "predicted": "132.White_crowned_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "082.Ringed_Kingfisher",
+      "predicted": "082.Ringed_Kingfisher",
+      "count": 9
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "082.Ringed_Kingfisher",
+      "predicted": "094.White_breasted_Nuthatch",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "083.White_breasted_Kingfisher",
+      "predicted": "083.White_breasted_Kingfisher",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "090.Red_breasted_Merganser",
+      "predicted": "050.Eared_Grebe",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "090.Red_breasted_Merganser",
+      "predicted": "090.Red_breasted_Merganser",
+      "count": 2
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "091.Mockingbird",
+      "predicted": "078.Gray_Kingbird",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "091.Mockingbird",
+      "predicted": "091.Mockingbird",
+      "count": 5
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "091.Mockingbird",
+      "predicted": "142.Black_Tern",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "093.Clark_Nutcracker",
+      "predicted": "093.Clark_Nutcracker",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "094.White_breasted_Nuthatch",
+      "predicted": "094.White_breasted_Nuthatch",
+      "count": 9
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "094.White_breasted_Nuthatch",
+      "predicted": "135.Bank_Swallow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "095.Baltimore_Oriole",
+      "predicted": "095.Baltimore_Oriole",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "097.Orchard_Oriole",
+      "predicted": "097.Orchard_Oriole",
+      "count": 10
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "099.Ovenbird",
+      "predicted": "099.Ovenbird",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "099.Ovenbird",
+      "predicted": "120.Fox_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "100.Brown_Pelican",
+      "predicted": "100.Brown_Pelican",
+      "count": 11
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "117.Clay_colored_Sparrow",
+      "predicted": "099.Ovenbird",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "117.Clay_colored_Sparrow",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "120.Fox_Sparrow",
+      "predicted": "120.Fox_Sparrow",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "120.Fox_Sparrow",
+      "predicted": "128.Seaside_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "120.Fox_Sparrow",
+      "predicted": "150.Sage_Thrasher",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "121.Grasshopper_Sparrow",
+      "predicted": "117.Clay_colored_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "121.Grasshopper_Sparrow",
+      "predicted": "121.Grasshopper_Sparrow",
+      "count": 9
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "125.Lincoln_Sparrow",
+      "predicted": "125.Lincoln_Sparrow",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "091.Mockingbird",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "120.Fox_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "125.Lincoln_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "128.Seaside_Sparrow",
+      "count": 9
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "128.Seaside_Sparrow",
+      "predicted": "199.Winter_Wren",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "128.Seaside_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "132.White_crowned_Sparrow",
+      "count": 10
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "132.White_crowned_Sparrow",
+      "predicted": "150.Sage_Thrasher",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "133.White_throated_Sparrow",
+      "predicted": "133.White_throated_Sparrow",
+      "count": 5
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "135.Bank_Swallow",
+      "predicted": "076.Dark_eyed_Junco",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "135.Bank_Swallow",
+      "predicted": "135.Bank_Swallow",
+      "count": 11
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "135.Bank_Swallow",
+      "predicted": "199.Winter_Wren",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "139.Scarlet_Tanager",
+      "predicted": "139.Scarlet_Tanager",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "142.Black_Tern",
+      "predicted": "142.Black_Tern",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "148.Green_tailed_Towhee",
+      "predicted": "148.Green_tailed_Towhee",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "150.Sage_Thrasher",
+      "predicted": "150.Sage_Thrasher",
+      "count": 9
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "153.Philadelphia_Vireo",
+      "predicted": "153.Philadelphia_Vireo",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "153.Philadelphia_Vireo",
+      "predicted": "200.Common_Yellowthroat",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "158.Bay_breasted_Warbler",
+      "predicted": "153.Philadelphia_Vireo",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "158.Bay_breasted_Warbler",
+      "predicted": "158.Bay_breasted_Warbler",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "158.Bay_breasted_Warbler",
+      "predicted": "175.Pine_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "158.Bay_breasted_Warbler",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "165.Chestnut_sided_Warbler",
+      "predicted": "165.Chestnut_sided_Warbler",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "170.Mourning_Warbler",
+      "predicted": "170.Mourning_Warbler",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "175.Pine_Warbler",
+      "predicted": "175.Pine_Warbler",
+      "count": 10
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "175.Pine_Warbler",
+      "predicted": "199.Winter_Wren",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "179.Tennessee_Warbler",
+      "predicted": "032.Mangrove_Cuckoo",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "179.Tennessee_Warbler",
+      "predicted": "179.Tennessee_Warbler",
+      "count": 6
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "181.Worm_eating_Warbler",
+      "predicted": "181.Worm_eating_Warbler",
+      "count": 7
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "184.Louisiana_Waterthrush",
+      "predicted": "184.Louisiana_Waterthrush",
+      "count": 5
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "199.Winter_Wren",
+      "predicted": "133.White_throated_Sparrow",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "199.Winter_Wren",
+      "predicted": "150.Sage_Thrasher",
+      "count": 1
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "199.Winter_Wren",
+      "predicted": "199.Winter_Wren",
+      "count": 8
+    },
+    {
+      "shot": 5,
+      "model": "M3c_fusion_support_norm_gate",
+      "truth": "200.Common_Yellowthroat",
+      "predicted": "200.Common_Yellowthroat",
+      "count": 11
+    }
+  ]
+}

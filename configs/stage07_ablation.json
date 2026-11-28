@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "stage": "stage07_ablation",
+  "project_title": "Cross-Dataset Generalization for Few-Shot Fine-Grained Image Classification",
+  "paths": {
+    "cub_data_root": "data/raw/CUB_200_2011",
+    "cub_splits_dir": "data/splits/cub_clean_v1",
+    "nabirds_data_root": "data/raw/nabirds",
+    "nabirds_protocol_dir": "outputs/stage06_nabirds/protocol",
+    "taxonomy_csv": "outputs/stage06_nabirds/preflight/ebird_taxonomy_v2026.csv",
+    "imagenet_weights": "data/cache/torch/checkpoints/resnet18-f37072fd.pth",
+    "simclr_weights": "data/cache/weights/simclr_resnet18_backbone.pt",
+    "stage04_dir": "outputs/stage04_training",
+    "stage05_episodic_dir": "outputs/stage05_protonet/episodic_eval_seed42_600",
+    "stage05_distance_dir": "outputs/stage05_protonet/distance_comparison_seed42_600",
+    "stage05_representation_dir": "outputs/stage05_protonet/representation_full_seed42_600_cuda",
+    "stage06_nabirds_dir": "outputs/stage06_nabirds/full_seed42_600_cuda",
+    "feature_cache_dir": "data/cache/stage07_features",
+    "output_dir": "outputs/stage07_ablation",
+    "tmp_dir": ".tmp"
+  },
+  "seeds": [42, 43, 44],
+  "shots": [1, 5],
+  "n_way": 5,
+  "n_query": 5,
+  "eval_episodes": 600,
+  "ablation_a_backbone": {
+    "description": "Backbone initialization ablation (Random, ImageNet Supervised, SimCLR SSL) under unified Stage 04-06 protocol across seeds 42, 43, 44",
+    "initializations": ["random", "imagenet", "simclr"],
+    "reuse_seed42_from_stage04_06": true,
+    "train_missing_seeds": [43, 44],
+    "supervised_protocol": {
+      "epochs": 50,
+      "batch_size": 128,
+      "lr": 0.01,
+      "momentum": 0.9,
+      "weight_decay": 0.0001,
+      "min_lr": 0.0,
+      "amp": true,
+      "grad_clip": 5.0,
+      "val_episodes": 100,
+      "image_size": 224,
+      "deterministic": true
+    }
+  },
+  "ablation_b_distance": {
+    "description": "Distance metric ablation (Euclidean, Cosine, Train-Shared Regularized Diagonal Mahalanobis) on frozen embeddings",
+    "metrics": ["euclidean", "cosine", "mahalanobis"],
+    "mahalanobis": {
+      "estimator": "pooled_within_class_shrunk_diagonal",
+      "fit_split": "CUB Train (5890 images, 100 classes, df=5790)",
+      "shrinkage": 0.1,
+      "relative_jitter": 0.0001,
+      "absolute_jitter": 1e-8
+    }
+  },
+  "ablation_c_training_budget": {
+    "description": "5-way 1-shot episodic ProtoNet training episode budget ablation (nested prefix trajectory)",
+    "budgets": [0, 90, 400, 800],
+    "primary_compared_budgets": [90, 400, 800],
+    "eval_milestones": [0, 30, 60, 90, 150, 200, 300, 400, 600, 800],
+    "initialization": "imagenet",
+    "method": "protonet",
+    "metric": "cosine",
+    "adapter": true,
+    "trainable_scope": "adapter",
+    "temperature": 0.1,
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "scheduler": null,
+    "n_way": 5,
+    "k_shot": 1,
+    "n_query": 5,
+    "selection_val_episodes": 100,
+    "selection_seed_offset": 10000
+  },
+  "ablation_d_representation": {
+    "description": "Global Cosine ProtoNet vs DN4 Local (Top-3) vs Row-ZScore 0.5/0.5 Fusion across seeds 42, 43, 44",
+    "representations": ["global", "local", "fusion"],
+    "local_k": 3,
+    "query_chunk": 4,
+    "fusion_weight": 0.5,
+    "zscore_eps": 1e-6
+  },
+  "statistics": {
+    "alpha": 0.05,
+    "multiple_testing_correction": "holm",
+    "ece_bins": 15
+  }
+}

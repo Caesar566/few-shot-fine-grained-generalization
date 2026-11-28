@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "status": "exploratory_validation_only_frozen_features",
+  "configuration": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\configs\\dn4_fusion_v1.json",
+  "config_sha256": "a1fef347273ca29c67b0d89869f3264b739e6a1a04434f378dad9223764c4dbf",
+  "code_fingerprint_sha256": "348b99097f71594983bd516decc77ced1abfac56a44843793cf4d38c1f444040",
+  "dataset": "CUB-200-2011 train manifest check and val images only",
+  "split_sha256": {
+    "train": "8ae8741fb9bc7930e2642ed2e33674f79d19b9e89428f7be7bfc07840ce71f5b",
+    "val": "8f5b47df130fbec258dd39ed2452d29029768289b8b2b7ad910df6ac0a8e8e00"
+  },
+  "train_classes": 100,
+  "validation_classes": 50,
+  "encoded_validation_images": 2082,
+  "backbone": {
+    "architecture": "ResNet-18",
+    "load_info": {
+      "source": "torchvision",
+      "weights": "ResNet18_Weights.IMAGENET1K_V1",
+      "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+      "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+    },
+    "trainable_parameters": 0
+  },
+  "device": "cuda",
+  "torch_version": "2.5.1+cu121",
+  "new_training_episodes": 0,
+  "validation_episodes_per_seed_and_shot": 30,
+  "plans": {
+    "1shot_seed42": {
+      "path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_fusion_v1\\episodes\\cub_val_5way_1shot_1query_30ep_seed10042_8f5b47df130f.json",
+      "sha256": "8f12986ba966c3fca1ae3d7d651be3899637f1d3daac11d10db0fe99200119c8"
+    },
+    "1shot_seed43": {
+      "path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_fusion_v1\\episodes\\cub_val_5way_1shot_1query_30ep_seed10043_8f5b47df130f.json",
+      "sha256": "c54600f82f2b640cfa2b31cbee1263aa08edfd0af41e95a612d499c208bbc7be"
+    },
+    "1shot_seed44": {
+      "path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_fusion_v1\\episodes\\cub_val_5way_1shot_1query_30ep_seed10044_8f5b47df130f.json",
+      "sha256": "9ec8f789b523a961683292759e88917b48e464c1e48ebc72ef66f9a6a4b6a226"
+    },
+    "5shot_seed42": {
+      "path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_fusion_v1\\episodes\\cub_val_5way_5shot_1query_30ep_seed10042_8f5b47df130f.json",
+      "sha256": "6178e3f8582953856b040a23116110637806b03210ccf2c7dfce86925020f15e"
+    },
+    "5shot_seed43": {
+      "path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_fusion_v1\\episodes\\cub_val_5way_5shot_1query_30ep_seed10043_8f5b47df130f.json",
+      "sha256": "a85d2a2f9d37405378ec3a69c8d183a7c807dd14014255a92b839dd25566dbdd"
+    },
+    "5shot_seed44": {
+      "path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_fusion_v1\\episodes\\cub_val_5way_5shot_1query_30ep_seed10044_8f5b47df130f.json",
+      "sha256": "82e42a9a693fd55ec02349d65d134b91098b357e51bf7af48e66f6420c0c18a3"
+    }
+  },
+  "selection": {
+    "1shot": {
+      "local_k": 5,
+      "local_weight": 0.25,
+      "mean_validation_accuracy": 0.7422222222222224,
+      "mean_validation_nll": 0.9069266769286557,
+      "selection_rule": "highest 3-seed mean val accuracy; ties lower NLL, k, weight"
+    },
+    "5shot": {
+      "local_k": 1,
+      "local_weight": 0.25,
+      "mean_validation_accuracy": 0.9222222222222222,
+      "mean_validation_nll": 0.6253492229284348,
+      "selection_rule": "highest 3-seed mean val accuracy; ties lower NLL, k, weight"
+    }
+  },
+  "outputs": {
+    "episode_metrics": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_fusion_v1\\episode_metrics.csv",
+    "summary": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\outputs\\cub_dn4_fusion_v1\\summary.csv"
+  },
+  "interpretation": "Candidate comparison and selection use CUB validation classes only; not independent test results"
+}

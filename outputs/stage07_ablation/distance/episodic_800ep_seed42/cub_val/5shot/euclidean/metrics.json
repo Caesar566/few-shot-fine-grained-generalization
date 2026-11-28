@@ -1,0 +1,66 @@
+{
+  "episodes": 600,
+  "mean_accuracy": 0.9216000000000001,
+  "sample_std": 0.07008775801121331,
+  "standard_error": 0.002861320739052275,
+  "ci95": [
+    0.9159805599259994,
+    0.9272194400740008
+  ],
+  "ci95_half_width": 0.005619440074000701,
+  "ci_method": "two-sided Student-t, df=n-1, sample std ddof=1",
+  "ci_unit": "episode; conditional on fixed checkpoint, CUB Val and sampling protocol",
+  "t_critical": 1.9639322489452784,
+  "minimum": 0.64,
+  "maximum": 1.0,
+  "episode_macro_f1_mean": 0.9198588411588412,
+  "episode_macro_f1_std": 0.0720493637060035,
+  "pooled_species_macro_f1_all": 0.9209452788754935,
+  "pooled_species_macro_f1_active": 0.9209452788754935,
+  "nll_mean": 1.2802778643848407,
+  "ece_mean": 0.639599890695034,
+  "classification_seconds": 1.127479900000253,
+  "ms_per_episode": 1.8791331666670885,
+  "gpu_peak_allocated_mb": 174.06982421875,
+  "gpu_peak_reserved_mb": 440.0,
+  "episode_slot_confusion_5x5": [
+    [
+      2784,
+      60,
+      49,
+      61,
+      46
+    ],
+    [
+      46,
+      2765,
+      60,
+      70,
+      59
+    ],
+    [
+      74,
+      67,
+      2755,
+      46,
+      58
+    ],
+    [
+      65,
+      66,
+      51,
+      2741,
+      77
+    ],
+    [
+      57,
+      49,
+      58,
+      57,
+      2779
+    ]
+  ],
+  "episode_slot_confusion_note": "Episode-local class slots 0..4 (rows=true, cols=pred); NOT global bird species.",
+  "species_count": 50,
+  "total_queries": 15000
+}

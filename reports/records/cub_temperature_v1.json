@@ -1,0 +1,74 @@
+{
+  "scope": "CUB validation only; same 30-episode plan per seed; no new test evaluation",
+  "comparison": "same ProtoNet training protocol except fixed vs learnable scalar temperature",
+  "seeds": {
+    "44": {
+      "learnable": {
+        "accuracy": 0.8333333333333335,
+        "nll": 1.3395928959081622,
+        "ece": 0.5862544051875072,
+        "episode_plan_hash": "9ec8f789b523a961683292759e88917b48e464c1e48ebc72ef66f9a6a4b6a226",
+        "checkpoint_sha256": "52511de7f8d6c1b358cac163d325b5e77265948e36df6068ad22168bc66b5895",
+        "selected_temperature": 0.9897777994353048
+      },
+      "fixed": {
+        "accuracy": 0.8333333333333335,
+        "nll": 1.3421261022610105,
+        "ece": 0.586991934679648,
+        "episode_plan_hash": "9ec8f789b523a961683292759e88917b48e464c1e48ebc72ef66f9a6a4b6a226",
+        "checkpoint_sha256": "d90fbd2f74319a2d982aeba2ec9a1b89756eb37ada9f9be5a5f749706b07d49e"
+      }
+    },
+    "43": {
+      "learnable": {
+        "accuracy": 0.7733333333333335,
+        "nll": 1.3769588193979088,
+        "ece": 0.5398916438044322,
+        "episode_plan_hash": "c54600f82f2b640cfa2b31cbee1263aa08edfd0af41e95a612d499c208bbc7be",
+        "checkpoint_sha256": "63a0ab80d357526b09896c33e3e859cec364ab6613bcad14c68443c3ac64cdf2",
+        "selected_temperature": 0.9899307751473752
+      },
+      "fixed": {
+        "accuracy": 0.7733333333333335,
+        "nll": 1.379138370060243,
+        "ece": 0.5404916692781967,
+        "episode_plan_hash": "c54600f82f2b640cfa2b31cbee1263aa08edfd0af41e95a612d499c208bbc7be",
+        "checkpoint_sha256": "8c2f9c093c3f0f3b77f1ca4ad35d61e256f55830b4ab332e5481411fe7325678"
+      }
+    },
+    "42": {
+      "fixed": {
+        "accuracy": 0.7466666666666668,
+        "nll": 1.3866291402164734,
+        "ece": 0.5046967924109358,
+        "episode_plan_hash": "8f12986ba966c3fca1ae3d7d651be3899637f1d3daac11d10db0fe99200119c8",
+        "checkpoint_sha256": "a07f902b2c2e78494c68f98d1058fcdde83d42209c6639b45274917a406af9d1"
+      },
+      "learnable": {
+        "accuracy": 0.7466666666666668,
+        "nll": 1.3845585951657677,
+        "ece": 0.5040921135842075,
+        "episode_plan_hash": "8f12986ba966c3fca1ae3d7d651be3899637f1d3daac11d10db0fe99200119c8",
+        "checkpoint_sha256": "e78f06e336471d0414ed3ab81d8087dca07f4df57a1a03853389f736d9184859",
+        "selected_temperature": 0.9900335856371845
+      }
+    }
+  },
+  "mean": {
+    "fixed": {
+      "accuracy": 0.7844444444444446,
+      "nll": 1.369297870845909,
+      "ece": 0.5440601321229268
+    },
+    "learnable": {
+      "accuracy": 0.7844444444444446,
+      "nll": 1.3670367701572796,
+      "ece": 0.5434127208587156
+    }
+  },
+  "paired_mean_delta_learnable_minus_fixed": {
+    "accuracy": 0.0,
+    "nll": -0.0022611006886294285,
+    "ece": -0.0006474112642112321
+  }
+}

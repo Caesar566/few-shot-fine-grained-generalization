@@ -1,0 +1,52 @@
+{
+  "val_total_classes": 50,
+  "val_total_images": 2947,
+  "shots_analyzed": [
+    1,
+    5
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "episodes_per_seed": 30,
+  "results": {
+    "1shot": {
+      "total_selection_episodes": 90,
+      "total_confirmation_episodes": 90,
+      "exact_episode_tuple_overlap_count": 0,
+      "classes_used_in_selection": 50,
+      "classes_used_in_confirmation": 50,
+      "classes_overlap_count": 50,
+      "classes_overlap_ratio": 1.0,
+      "unique_images_in_selection": 789,
+      "unique_images_in_confirmation": 781,
+      "support_image_overlap_count": 55,
+      "query_image_overlap_count": 63,
+      "support_query_cross_overlap_count": 125,
+      "all_image_overlap_count": 212,
+      "all_image_overlap_ratio_vs_selection": 0.26869455006337134,
+      "all_image_overlap_ratio_vs_val_total": 0.07193756362402443,
+      "intra_episode_leakage_count": 0
+    },
+    "5shot": {
+      "total_selection_episodes": 90,
+      "total_confirmation_episodes": 90,
+      "exact_episode_tuple_overlap_count": 0,
+      "classes_used_in_selection": 50,
+      "classes_used_in_confirmation": 50,
+      "classes_overlap_count": 50,
+      "classes_overlap_ratio": 1.0,
+      "unique_images_in_selection": 1773,
+      "unique_images_in_confirmation": 1782,
+      "support_image_overlap_count": 856,
+      "query_image_overlap_count": 59,
+      "support_query_cross_overlap_count": 425,
+      "all_image_overlap_count": 1073,
+      "all_image_overlap_ratio_vs_selection": 0.6051889452904682,
+      "all_image_overlap_ratio_vs_val_total": 0.3640990838140482,
+      "intra_episode_leakage_count": 0
+    }
+  }
+}

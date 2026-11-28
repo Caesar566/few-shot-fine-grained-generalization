@@ -1,0 +1,161 @@
+{
+  "status": "CUB test split already viewed and used for first-round comparison",
+  "dataset": "CUB-200-2011",
+  "test_plan_count": 6,
+  "test_evaluation_count": 12,
+  "test_plans": [
+    {
+      "path": "outputs/cub_study_v1/episodes/cub_test_5way_1shot_1query_200ep_seed20042_96f24c38b0ea.json",
+      "sha256": "3a00ceabeca1f38c73d238d5c1f649a5632070d5531bbea697d374564cbd763a",
+      "shot": 1,
+      "seed": 20042,
+      "episodes": 200
+    },
+    {
+      "path": "outputs/cub_study_v1/episodes/cub_test_5way_1shot_1query_200ep_seed20043_96f24c38b0ea.json",
+      "sha256": "d14f4175a5ed3e4ed7d3baa082072ef360dff2479f4e224e6e4d949a4fe29daf",
+      "shot": 1,
+      "seed": 20043,
+      "episodes": 200
+    },
+    {
+      "path": "outputs/cub_study_v1/episodes/cub_test_5way_1shot_1query_200ep_seed20044_96f24c38b0ea.json",
+      "sha256": "33f0e90b3b8d5c1656b9a26427c4d6e15db0f27a08986095930881cd7416b5ee",
+      "shot": 1,
+      "seed": 20044,
+      "episodes": 200
+    },
+    {
+      "path": "outputs/cub_study_v1/episodes/cub_test_5way_5shot_1query_200ep_seed20042_96f24c38b0ea.json",
+      "sha256": "c56e2305fe46b9bf1256d173e86cf420c0375cd5921453ec42ce9e02ee2fa25e",
+      "shot": 5,
+      "seed": 20042,
+      "episodes": 200
+    },
+    {
+      "path": "outputs/cub_study_v1/episodes/cub_test_5way_5shot_1query_200ep_seed20043_96f24c38b0ea.json",
+      "sha256": "512d6b6b8579e4b9dce4d709a73cbcc4ad64a9a033f8beb4d5e79a66b7ba003b",
+      "shot": 5,
+      "seed": 20043,
+      "episodes": 200
+    },
+    {
+      "path": "outputs/cub_study_v1/episodes/cub_test_5way_5shot_1query_200ep_seed20044_96f24c38b0ea.json",
+      "sha256": "d7f558ce6dac0d02a01f2d454ab5e79e130738c8a30d05045b500344f137d229",
+      "shot": 5,
+      "seed": 20044,
+      "episodes": 200
+    }
+  ],
+  "test_evaluations": [
+    {
+      "path": "outputs/cub_study_v1/evaluations/35dc38512785/cub_5way_1shot_1query_200ep_seed20044_96f24c38b0ea.json",
+      "sha256": "a468fdc688a1aa488a5b8964ba13493bc0579470c7671a26066b7e2cdbe57e92",
+      "method": "global_local",
+      "seed": 44,
+      "shot": 1,
+      "episode_plan_hash": "c4ae9c049bba11b32680151e4b8c3aec17fde84309f524361621b8f6313d78c0",
+      "checkpoint_sha256": "35dc385127851346a38cb6924813b5ea2e3c8057e1d11ad3ea3cc0de10604470"
+    },
+    {
+      "path": "outputs/cub_study_v1/evaluations/35dc38512785/cub_5way_5shot_1query_200ep_seed20044_96f24c38b0ea.json",
+      "sha256": "11e445c210b4672521395308c40a3a8d3100687c7c46afba8af133285bd09893",
+      "method": "global_local",
+      "seed": 44,
+      "shot": 5,
+      "episode_plan_hash": "5f0259bd46284f303e5d990236a7a77548b13096b018998a60b9505b0f63abe1",
+      "checkpoint_sha256": "35dc385127851346a38cb6924813b5ea2e3c8057e1d11ad3ea3cc0de10604470"
+    },
+    {
+      "path": "outputs/cub_study_v1/evaluations/8400fe3179ba/cub_5way_1shot_1query_200ep_seed20043_96f24c38b0ea.json",
+      "sha256": "d7c8fe8b4aa27f798b645326bc996fda5a9c58b4902a097311f061003212f56c",
+      "method": "global_local",
+      "seed": 43,
+      "shot": 1,
+      "episode_plan_hash": "8026c589964ec3ac0a1a00e668327a44ca3786911e5e877605d06fb621453a76",
+      "checkpoint_sha256": "8400fe3179ba6c475d55eaf5f1732a31e6a9ceab0b3397c3199fa0911b9def55"
+    },
+    {
+      "path": "outputs/cub_study_v1/evaluations/8400fe3179ba/cub_5way_5shot_1query_200ep_seed20043_96f24c38b0ea.json",
+      "sha256": "82fa8dd133e5fd0f3f0ba8817240c644036c422c1affabdf528b95fdbbbfc6eb",
+      "method": "global_local",
+      "seed": 43,
+      "shot": 5,
+      "episode_plan_hash": "f53874f4dd831e6a960b9aa404fbf87b7f1244d6e980e0595dc6d0bd829cdf53",
+      "checkpoint_sha256": "8400fe3179ba6c475d55eaf5f1732a31e6a9ceab0b3397c3199fa0911b9def55"
+    },
+    {
+      "path": "outputs/cub_study_v1/evaluations/8c2f9c093c3f/cub_5way_1shot_1query_200ep_seed20043_96f24c38b0ea.json",
+      "sha256": "e8a9a46e2b11071e31bfbcf00fcd9a1f9fe7ce3665238dd4786167c4c871832b",
+      "method": "protonet",
+      "seed": 43,
+      "shot": 1,
+      "episode_plan_hash": "8026c589964ec3ac0a1a00e668327a44ca3786911e5e877605d06fb621453a76",
+      "checkpoint_sha256": "8c2f9c093c3f0f3b77f1ca4ad35d61e256f55830b4ab332e5481411fe7325678"
+    },
+    {
+      "path": "outputs/cub_study_v1/evaluations/8c2f9c093c3f/cub_5way_5shot_1query_200ep_seed20043_96f24c38b0ea.json",
+      "sha256": "1afbe5078d4757e99c9d19090861aedba00232b70ab3d462117e99dbf6e66495",
+      "method": "protonet",
+      "seed": 43,
+      "shot": 5,
+      "episode_plan_hash": "f53874f4dd831e6a960b9aa404fbf87b7f1244d6e980e0595dc6d0bd829cdf53",
+      "checkpoint_sha256": "8c2f9c093c3f0f3b77f1ca4ad35d61e256f55830b4ab332e5481411fe7325678"
+    },
+    {
+      "path": "outputs/cub_study_v1/evaluations/a07f902b2c2e/cub_5way_1shot_1query_200ep_seed20042_96f24c38b0ea.json",
+      "sha256": "7e41f58dfebbc0decaf078656ff82499ecc9d012eeedc9fe2bf6b9ab97e27f14",
+      "method": "protonet",
+      "seed": 42,
+      "shot": 1,
+      "episode_plan_hash": "e5e9cb8c47ce5c536be59be7cea338922902018f91c3b9a576a42b7e03ce6e08",
+      "checkpoint_sha256": "a07f902b2c2e78494c68f98d1058fcdde83d42209c6639b45274917a406af9d1"
+    },
+    {
+      "path": "outputs/cub_study_v1/evaluations/a07f902b2c2e/cub_5way_5shot_1query_200ep_seed20042_96f24c38b0ea.json",
+      "sha256": "fd6137111b2ec6904209068675dc9347823b39be986273d543a773bbf40c5ebd",
+      "method": "protonet",
+      "seed": 42,
+      "shot": 5,
+      "episode_plan_hash": "987932ae97d4437b7c794d24569451ca30bd20a5bb5b7126027360ddc5bad15f",
+      "checkpoint_sha256": "a07f902b2c2e78494c68f98d1058fcdde83d42209c6639b45274917a406af9d1"
+    },
+    {
+      "path": "outputs/cub_study_v1/evaluations/d90fbd2f7431/cub_5way_1shot_1query_200ep_seed20044_96f24c38b0ea.json",
+      "sha256": "c73b4c9aee674fe8214e9fc27bf880c472cd0553fd8cc373b53e615d3ae5dd78",
+      "method": "protonet",
+      "seed": 44,
+      "shot": 1,
+      "episode_plan_hash": "c4ae9c049bba11b32680151e4b8c3aec17fde84309f524361621b8f6313d78c0",
+      "checkpoint_sha256": "d90fbd2f74319a2d982aeba2ec9a1b89756eb37ada9f9be5a5f749706b07d49e"
+    },
+    {
+      "path": "outputs/cub_study_v1/evaluations/d90fbd2f7431/cub_5way_5shot_1query_200ep_seed20044_96f24c38b0ea.json",
+      "sha256": "fe16f4494a73786e8f9c385b09162ae306802bad38edbfd959eedc3bb4a05471",
+      "method": "protonet",
+      "seed": 44,
+      "shot": 5,
+      "episode_plan_hash": "5f0259bd46284f303e5d990236a7a77548b13096b018998a60b9505b0f63abe1",
+      "checkpoint_sha256": "d90fbd2f74319a2d982aeba2ec9a1b89756eb37ada9f9be5a5f749706b07d49e"
+    },
+    {
+      "path": "outputs/cub_study_v1/evaluations/f5a502b4a788/cub_5way_1shot_1query_200ep_seed20042_96f24c38b0ea.json",
+      "sha256": "59c8abcaed1768bdb7c657112789c558f0ad55c1104ae03bcd666072678f1065",
+      "method": "global_local",
+      "seed": 42,
+      "shot": 1,
+      "episode_plan_hash": "e5e9cb8c47ce5c536be59be7cea338922902018f91c3b9a576a42b7e03ce6e08",
+      "checkpoint_sha256": "f5a502b4a78843147a155d22a7f4cef40a420772b22bc97b492ca6ffcb991345"
+    },
+    {
+      "path": "outputs/cub_study_v1/evaluations/f5a502b4a788/cub_5way_5shot_1query_200ep_seed20042_96f24c38b0ea.json",
+      "sha256": "8279213f6e1d8b9b3da698913dce3d204483d8ce493c22ff583827c329974796",
+      "method": "global_local",
+      "seed": 42,
+      "shot": 5,
+      "episode_plan_hash": "987932ae97d4437b7c794d24569451ca30bd20a5bb5b7126027360ddc5bad15f",
+      "checkpoint_sha256": "f5a502b4a78843147a155d22a7f4cef40a420772b22bc97b492ca6ffcb991345"
+    }
+  ],
+  "interpretation": "Further candidate selection or confirmation on this same test split is exploratory, even with new episode seeds"
+}

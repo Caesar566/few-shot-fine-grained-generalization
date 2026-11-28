@@ -1,0 +1,4 @@
+{
+  "status": "completed",
+  "checkpoint": "outputs\\stage07_ablation\\backbone\\runs\\supervised_simclr_seed44\\checkpoints\\best.pth"
+}

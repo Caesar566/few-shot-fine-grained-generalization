@@ -47,7 +47,7 @@ def sha(path):
 def code_version(root):
     """Record actual source hashes even when distributed without Git metadata."""
     root = Path(root)
-    result = dict(head=None, files={str(f.relative_to(root)): sha(f)
+    result = dict(head=None, files={f.relative_to(root).as_posix(): sha(f)
                                    for f in sorted((root/'src').rglob('*.py'))})
     try:
         result['head'] = subprocess.check_output(

@@ -1,0 +1,58 @@
+[
+  {
+    "episode_id": 364,
+    "failure_type": "Global Correct vs DN4 Local & Fusion Misclassified",
+    "query_id": "8133e345-0bf9-4a7b-b64d-05e56875fd89",
+    "query_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\nabirds\\images\\0498\\8133e3450bf94a7bb64d05e56875fd89.jpg",
+    "true_support_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\nabirds\\images\\0498\\006d15d8b0de4c2292fec80e94829e8c.jpg",
+    "pred_support_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\nabirds\\images\\0612\\dcced70010f0490483be272a968c43da.jpg",
+    "true_species": "Crested Caracara",
+    "pred_species": "Ross's Goose",
+    "global_verdict": "CORRECT (Crested Caracara)",
+    "local_verdict": "WRONG -> Ross's Goose",
+    "fusion_verdict": "WRONG -> Ross's Goose",
+    "observation": "Query & impostor support share similar branch/foliage background texture; 7x7 patch descriptors match background patches over small bird body."
+  },
+  {
+    "episode_id": 112,
+    "failure_type": "Global Correct vs DN4 Local & Fusion Misclassified",
+    "query_id": "18d218cf-4117-4b84-8dc7-835b327b3f86",
+    "query_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\nabirds\\images\\0486\\18d218cf41174b848dc7835b327b3f86.jpg",
+    "true_support_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\nabirds\\images\\0486\\aa02c5064bc24a73a1ca3bf6c858e75d.jpg",
+    "pred_support_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\nabirds\\images\\0351\\81b46f43fae7463a985b9f1f5fa6f7e3.jpg",
+    "true_species": "Glossy Ibis",
+    "pred_species": "Reddish Egret",
+    "global_verdict": "CORRECT (Glossy Ibis)",
+    "local_verdict": "WRONG -> Reddish Egret",
+    "fusion_verdict": "WRONG -> Reddish Egret",
+    "observation": "Strong pose/viewpoint shift between 1-shot support and query causes part misalignment across fixed 7x7 grid cells."
+  },
+  {
+    "episode_id": 417,
+    "failure_type": "Congeneric Fine-Grained Species Confusion (Same Genus)",
+    "query_id": "4c39c205-f880-4827-a94f-245d2146c4ce",
+    "query_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\nabirds\\images\\0957\\4c39c205f8804827a94f245d2146c4ce.jpg",
+    "true_support_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\nabirds\\images\\0957\\dcfe4b5123d541f6989fb760e08f4c1e.jpg",
+    "pred_support_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\nabirds\\images\\0801\\d1ec09f193ae4cd2b0de19fd976074e6.jpg",
+    "true_species": "American Crow (Corvus brachyrhynchos)",
+    "pred_species": "Chihuahuan Raven (Corvus cryptoleucus)",
+    "global_verdict": "WRONG -> Chihuahuan Raven",
+    "local_verdict": "WRONG -> Chihuahuan Raven",
+    "fusion_verdict": "WRONG -> Chihuahuan Raven",
+    "observation": "Congeneric species (same genus) with near-identical plumage pattern and lighting contrast; single support image insufficient to separate subtle bill/wing markings."
+  },
+  {
+    "episode_id": 567,
+    "failure_type": "Congeneric Fine-Grained Species Confusion (Same Genus)",
+    "query_id": "e1f2772b-7a8f-492a-b7fb-c7baef43683e",
+    "query_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\nabirds\\images\\0677\\e1f2772b7a8f492ab7fbc7baef43683e.jpg",
+    "true_support_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\nabirds\\images\\0378\\ca026474fce645379504e8afda7b11c3.jpg",
+    "pred_support_path": "D:\\YMU\\class\\project\\few-shot-fine-grained-generalization\\data\\raw\\nabirds\\images\\0676\\d41f4d75e1564178a31549fae6b84e41.jpg",
+    "true_species": "Broad-tailed Hummingbird (Selasphorus platycercus)",
+    "pred_species": "Calliope Hummingbird (Selasphorus calliope)",
+    "global_verdict": "WRONG -> Calliope Hummingbird",
+    "local_verdict": "WRONG -> Calliope Hummingbird",
+    "fusion_verdict": "WRONG -> Calliope Hummingbird",
+    "observation": "Fine-grained sibling species under water/sky illumination shift; cross-dataset variance exceeds inter-species margin in 1-shot."
+  }
+]
