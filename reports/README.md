@@ -7,6 +7,8 @@
 ## 1. 核心报告与审计导航
 
 - [工程状态与目录](../PROJECT_STATUS.md)
+- [Stage 07 最终实验验收](../outputs/stage07_ablation/STAGE07_FINAL_ACCEPTANCE.md) · [统计审计](../outputs/stage07_ablation/STAGE07_R1_STATISTICAL_AUDIT.md) · [复现说明](../docs/stage07_ablation.md)
+- [已完成的 NABirds 冻结协议评估](../docs/stage06_nabirds_automatic.md) · [物种筛选审计](../outputs/stage06_nabirds/protocol/audit_summary.json)
 - [2026-11-13 CUB 候选模型错误分析](cub_candidate_error_analysis_2026-11-13.md)及[物种混淆与配对计数](records/cub_candidate_error_summary_20261113.json)
 
 | 报告名称 | 存储路径 | 核心内容与科研结论 |
@@ -40,7 +42,7 @@
 
 ---
 
-## 3. 当前研究进展与主要实验结论
+## 3. CUB 局部匹配阶段成果
 
 1. **DN4 局部度量诊断发现**：
    - 原始 DN4 采用 $1/49$ 空间等权平均，外圈 24 个边缘网格（占总数 48.98%）在 1-shot 下产生负判别边际（$-0.0173$），完全抵消了中心 9 个前景网格的正边际（$+0.0470$）；
@@ -56,7 +58,7 @@
 
 ---
 
-## 4. 核心锁定候选模型与后续任务
+## 4. CUB 验证阶段核心候选模型
 
 为后续第四阶段正式评估锁定了 3 个主力模型及 1 个对照基线：
 1. **`M1_global_cosine_protonet`**：全局余弦原型基准。
@@ -64,4 +66,4 @@
 3. **`M2d_dn4_local_support_norm_gate`**：基于支持集范数门控的最优局部改进模型。
 4. **`M3c_fusion_support_norm_gate`**：全局与 D2 局部固定权重融合最佳候选模型。
 
-当前工作集中在 CUB 验证错误的人工归因。CUB 历史测试已用于比较，新独立确认依照 [独立评估协议](../docs/independent_eval_protocol.md)。NABirds 测试当前排除。
+本节是 CUB 验证阶段的候选档案。Stage 06 已完成冻结配置的 NABirds 测试，Stage 07 评估选用的配置、结果及证据见 [Stage 07 验收](../outputs/stage07_ablation/STAGE07_FINAL_ACCEPTANCE.md)。CUB 历史测试已用于比较，新候选的独立确认依照 [独立评估协议](../docs/independent_eval_protocol.md)。

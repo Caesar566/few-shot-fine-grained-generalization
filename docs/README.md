@@ -2,6 +2,9 @@
 
 保存课程题目、选题记录和后续实验协议。
 
+- [Stage 07 消融协议与复现](stage07_ablation.md) · [最终实验验收](../outputs/stage07_ablation/STAGE07_FINAL_ACCEPTANCE.md)
+- [Stage 06 已执行的 NABirds 自动筛选与评估协议](stage06_nabirds_automatic.md) · [人工物种审核流程](nabirds_protocol.md)
+- [独立确认的数据条件](independent_eval_protocol.md) · [当前工程进度](../PROJECT_STATUS.md)
 - `模式识别题目.pdf`：课程原始题目资料。
 
 1. 01_project_structure.md

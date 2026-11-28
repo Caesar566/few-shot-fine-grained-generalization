@@ -6,10 +6,11 @@
 - `stage01_data/`：第一阶段数据检查，包含 `cub_dedup/` 逻辑去重审计。
 - `stage02_backbone/`：第二阶段 Backbone 与初始化检查。
 - `stage03_smoke_train/`、`stage04_training/`、`stage05_protonet/`、`stage06_nabirds/`：阶段化训练、度量比较、配对 episodic 评测与 NABirds 跨数据集迁移输出。
+- [stage07_ablation/](stage07_ablation/) 含四组消融、三种子与逐 episode 记录、置信区间、显著性检验和图表。见 [最终验收](stage07_ablation/STAGE07_FINAL_ACCEPTANCE.md)、[逐种子结果](stage07_ablation/seed_summary.csv)和[复现说明](../docs/stage07_ablation.md)。
 
 历史 JSON、日志中的旧绝对路径为当时运行记录，保留原文；当前脚本与 Markdown 链接已更新。迁移没有运行训练或修改原始数据。
 
-`runs/` 保存每次训练的最佳模型、逐轮记录与 CUB 未见类指标；`episodes/` 保存固定验证与测试任务；`evaluations/` 保存独立复评及可选 query 预测记录。运行产物默认不提交 Git，需要提交的多种子汇总整理到 `reports/`。
+`runs/` 保存本地检查点和训练记录，`episodes/` 保存任务计划，`evaluations/` 保存复评记录。已归档的实验统计、任务计划和图表按阶段随仓库分发，权重、特征缓存和大型逐 query 预测留在本地。
 
 正式报告需要多随机种子和足够数量的固定测试 episode；单个 episode 的贯通检查不构成实验结论。
 
